@@ -339,6 +339,41 @@ const AREAS = {
   growth:'Büyüme', social:'Günlük Yaşam', education:'Eğitim', productivity:'Verimlilik', media:'Medya'
 };
 const FEATURED = ['ShipReady','Malzeme Robotu','Strategy Lab','YorumKart'];
+// Ürün sayfalarından alınan küçük önizleme görselleri (previews/*.webp, 640x400)
+const SHOTS = {
+  'Tepe Hanı’nın Misafirleri':'tepe-hani',
+  'Emlak Radarı':'emlak-radar',
+  'Malzeme Robotu':'malzeme-robotu',
+  'Strategy Lab':'strategy-lab',
+  'PropMatch':'propmatch',
+  'Hedge Prop Takip':'hedge-takip',
+  'YorumKart':'yorumkart',
+  'AppRadar':'app-radar',
+  'Dert Kavanozu':'dert-kavanozu',
+  'SketchTrip':'sketchtrip',
+  'ShipReady':'shipready',
+  'JobFit':'job-fit',
+  'InternFlow':'intern-flow',
+  'MarineFlow':'marine-flow',
+  'ForexLab':'forex-lab',
+  'TradeDeck':'tradedeck',
+  'SpecMatch':'specmatch',
+  'SpoolTrack':'spooltrack',
+  'P&ID Analyst':'pid-analist',
+  'MindBack':'mindback',
+  'Rutin':'rutin',
+  'Kalori Notu':'kalori-notu',
+  'MutfakPlan':'mutfakplan',
+  'Oyun Alanı Takip':'oyun-alani',
+  'PDF Düzenleyici':'pdf-duzenleyici',
+  'Review Analyzer':'review-analyzer',
+  'TrendFlow':'trendflow'
+};
+const shotOf = p => SHOTS[p.name] ? `/previews/${SHOTS[p.name]}.webp` : '';
+function shotMarkup(p, cls='card-shot'){
+  const src = shotOf(p); if (!src) return '';
+  return `<div class="${cls}"><img src="${src}" alt="${esc(p.name)} ekran görüntüsü" width="640" height="400" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div>`;
+}
 const isLive = p => p.primary && p.primary[1].startsWith('http');
 
 const $ = s => document.querySelector(s);
@@ -366,7 +401,8 @@ function linkMarkup(link, cls=''){
 
 function cardMarkup(p){
   const i = products.indexOf(p);
-  return `<article class="card" data-product="${i}" tabindex="0" aria-label="${esc(p.name)} detayı">
+  return `<article class="card${shotOf(p)?' has-shot':''}" data-product="${i}" tabindex="0" aria-label="${esc(p.name)} detayı">
+    ${shotMarkup(p)}
     <div class="card-top"><span class="icon">${esc(p.icon)}</span>
       <div class="badges">${p.added?'<span class="badge new">Yeni</span>':''}<span class="badge ${p.state}">${esc(p.status)}</span></div></div>
     <div class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</div>
@@ -411,6 +447,7 @@ function renderFeatured(){
   const box = $('#featured-grid'); if (!box) return;
   box.innerHTML = FEATURED.map(n=>products.find(p=>p.name===n)).filter(Boolean).map((p,i)=>`
     <a class="feature${i===0?' feature-hero':''}" href="${esc(p.primary[1])}" target="_blank" rel="noreferrer">
+      ${shotMarkup(p,'feature-shot')}
       <div class="feature-top"><span class="icon">${esc(p.icon)}</span><span class="live"><i></i>Canlı</span></div>
       <div class="feature-copy"><span class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</span>
         <h3>${esc(p.name)}</h3><p>${esc(p.summary)}</p></div>
@@ -427,6 +464,7 @@ function openModal(p){
     <h2 id="modal-title">${esc(p.name)}</h2>
     <p class="modal-summary">${esc(p.summary)}</p>
     <p class="modal-lead">${esc(p.detail)}</p>
+    ${shotMarkup(p,'modal-shot')}
     ${p.downloadPending?'<div class="beta-notice"><strong>Deneme sürümü</strong><span>İndirilebilir beta paketi hazırlanıyor.</span></div>':''}
     <div class="modal-meta"><div><span>Durum</span><strong>${esc(p.availability)}</strong></div><div><span>Alan</span><strong>${esc(areaLabel(p))}</strong></div></div>
     <div class="modal-actions">${linkMarkup(p.primary,'btn primary')}${linkMarkup(p.secondary,'btn ghost')}</div>`;

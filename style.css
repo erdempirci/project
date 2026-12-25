@@ -175,6 +175,16 @@ h1{font-size:clamp(52px,7.4vw,96px);line-height:.95;font-weight:700;margin:22px 
 .modal-actions{display:flex;gap:10px;flex-wrap:wrap}
 .modal-open{overflow:hidden}
 
+/* önizleme görselleri */
+.card{overflow:hidden}
+.card-shot,.feature-shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg2);border-bottom:1px solid var(--line)}
+.card-shot{margin:-22px -22px 4px}
+.feature-shot{margin:-24px -24px 0;flex-shrink:0}
+.card-shot img,.feature-shot img,.modal-shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .4s ease}
+.card:hover .card-shot img,.feature:hover .feature-shot img{transform:scale(1.03)}
+.card-shot:after,.feature-shot:after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.18));pointer-events:none}
+.modal-shot{margin:22px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;aspect-ratio:16/10;background:var(--panel)}
+
 @media (max-width:1020px){
   .nav nav{display:none}
   .hero{grid-template-columns:1fr;padding:64px 0 56px;gap:36px}
