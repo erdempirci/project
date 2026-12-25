@@ -399,10 +399,24 @@ function setStats(){
   set('count-all', products.length);
 }
 
-function linkMarkup(link, cls=''){
+function linkMarkup(link, cls='', p=null){
   if (!link) return '';
   const [label,url] = link, ext = url.startsWith('http'), zip = url.endsWith('.zip');
-  return `<a class="${cls}" href="${esc(url)}" ${ext?'target="_blank" rel="noreferrer"':''} ${zip?'download':''}>${esc(label)} <span aria-hidden="true">${zip?'↓':ext?'↗':'→'}</span></a>`;
+  return `<a class="${cls}" href="${esc(url)}" ${ext?'target="_blank" rel="noreferrer"':''} ${zip?'download':''}${trackAttr(p)}>${esc(label)} <span aria-hidden="true">${zip?'↓':ext?'↗':'→'}</span></a>`;
+}
+
+// Ziyaret ölçümü (Vercel Web Analytics). Hobby planında özel olay yok, bu yüzden
+// detay açma ve link tıklamaları sanal sayfa görüntülemesi olarak sayılır:
+//   /detay/<ürün>  -> ürünün detay penceresi açıldı
+//   /tiklama/<ürün> -> ürünün demo, indirme ya da bekleme listesi linkine basıldı
+const TR_MAP = {'ç':'c','ğ':'g','ı':'i','i̇':'i','ö':'o','ş':'s','ü':'u','â':'a','î':'i','û':'u'};
+const slugOf = p => p.name.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g,c=>TR_MAP[c]||c)
+  .normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const trackAttr = p => p ? ` data-urun="${esc(slugOf(p))}"` : '';
+function olc(tur, p){
+  const slug = typeof p === 'string' ? p : (p ? slugOf(p) : '');
+  if (!slug || typeof window.va !== 'function') return;
+  try { window.va('pageview', { route: `/${tur}/[urun]`, path: `/${tur}/${slug}` }); } catch (_) {}
 }
 
 const CONTACT = 'hello@trendflowapp.com';
@@ -413,7 +427,7 @@ function waitlistHref(p){
 }
 function waitlistMarkup(p, cls){
   if (!p.waitlist || p.primary) return '';
-  return `<a class="${cls}" href="${esc(waitlistHref(p))}">${esc(p.waitlist)} <span aria-hidden="true">✉</span></a>`;
+  return `<a class="${cls}" href="${esc(waitlistHref(p))}"${trackAttr(p)}>${esc(p.waitlist)} <span aria-hidden="true">✉</span></a>`;
 }
 
 function cardMarkup(p){
@@ -427,7 +441,7 @@ function cardMarkup(p){
     <p class="card-summary">${esc(p.summary)}</p>
     <div class="card-foot">
       <span class="availability">${esc(p.availability)}</span>
-      <div class="card-links">${p.primary?linkMarkup(p.primary,'go'):waitlistMarkup(p,'go waitlist')}<button class="detail-link" type="button">Detay</button></div>
+      <div class="card-links">${p.primary?linkMarkup(p.primary,'go',p):waitlistMarkup(p,'go waitlist')}<button class="detail-link" type="button">Detay</button></div>
     </div>
   </article>`;
 }
@@ -463,7 +477,7 @@ function renderNew(){
 function renderFeatured(){
   const box = $('#featured-grid'); if (!box) return;
   box.innerHTML = FEATURED.map(n=>products.find(p=>p.name===n)).filter(Boolean).map((p,i)=>`
-    <a class="feature${i===0?' feature-hero':''}" href="${esc(p.primary[1])}" target="_blank" rel="noreferrer">
+    <a class="feature${i===0?' feature-hero':''}" href="${esc(p.primary[1])}" target="_blank" rel="noreferrer"${trackAttr(p)}>
       ${shotMarkup(p,'feature-shot')}
       <div class="feature-top"><span class="icon">${esc(p.icon)}</span><span class="live"><i></i>Canlı</span></div>
       <div class="feature-copy"><span class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</span>
@@ -485,8 +499,9 @@ function openModal(p){
     ${p.downloadPending?'<div class="beta-notice"><strong>Deneme sürümü</strong><span>İndirilebilir beta paketi hazırlanıyor.</span></div>':''}
     <div class="modal-meta"><div><span>Durum</span><strong>${esc(p.availability)}</strong></div><div><span>Alan</span><strong>${esc(areaLabel(p))}</strong></div></div>
     ${p.waitlist && !p.primary?`<div class="waitlist-box"><strong>Henüz herkese açık değil</strong><span>Açıldığında ilk sen haberdar ol. Butona basınca hazır bir e-posta açılır, göndermen yeterli.</span></div>`:''}
-    <div class="modal-actions">${linkMarkup(p.primary,'btn primary')}${waitlistMarkup(p,'btn primary')}${linkMarkup(p.secondary,'btn ghost')}</div>`;
+    <div class="modal-actions">${linkMarkup(p.primary,'btn primary',p)}${waitlistMarkup(p,'btn primary')}${linkMarkup(p.secondary,'btn ghost',p)}</div>`;
   modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.classList.add('modal-open');
+  olc('detay', p);
   modal.querySelector('.modal-close')?.focus();
 }
 function closeModal(){ if(!modal) return; modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.classList.remove('modal-open'); }
@@ -497,7 +512,8 @@ filters?.addEventListener('click', e=>{
 });
 search?.addEventListener('input', render);
 document.addEventListener('click', e=>{
-  if (e.target.closest('a')) return;
+  const a = e.target.closest('a');
+  if (a) { if (a.dataset.urun) olc('tiklama', a.dataset.urun); return; }
   const el = e.target.closest('[data-product]');
   if (el) openModal(products[Number(el.dataset.product)]);
 });
