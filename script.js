@@ -1,94 +1,94 @@
 const products = [
   {
-    icon:'TH', name:'Tepe Hanı’nın Misafirleri', status:'Live beta', state:'pilot', area:'education', category:'Çocuk Hikâye Oyunu', added:true,
-    availability:'Vercel production • tablet + telefon',
+    icon:'TH', name:'Tepe Hanı’nın Misafirleri', status:'Canlı beta', state:'pilot', area:'education', category:'Çocuk Hikâye Oyunu', added:true,
+    availability:'Vercel’de yayında • tablet + telefon',
     summary:'Çocuğun tablette anlattığı misafiri, ebeveynin telefonda resimli kitapta bulduğu iki cihazlı hikâye oyunu.',
     desc:'Ürün Stüdyosu’nun ilk ürünü: aile içinde konuşmayı ve hayal gücünü başlatan etkileşimli masal.',
-    detail:'Çocuk tablette kapıdan gelen misafirin hikâyesini anlatır, ebeveyn telefonda okuyup resimli kitapta o misafiri bulur. AI ajan ekibiyle bulunup üretilen ilk ürün.',
+    detail:'Çocuk tablette kapıdan gelen misafirin hikâyesini anlatır, ebeveyn telefonda okuyup resimli kitapta o misafiri bulur. Yapay zekâ ajan ekibiyle bulunup üretilen ilk ürün.',
     primary:['Canlı demoyu aç','https://urun-studyosu-ochre.vercel.app'], secondary:null
   },
   {
-    icon:'ER', name:'Emlak Radarı', status:'Live beta', state:'pilot', area:'business', category:'İcra & Banka İlanları', added:true,
-    availability:'Vercel production • günlük tarama',
+    icon:'ER', name:'Emlak Radarı', status:'Canlı beta', state:'pilot', area:'business', category:'İcra & Banka İlanları', added:true,
+    availability:'Vercel’de yayında • günlük tarama',
     summary:'İcra ve kurum ihalelerinde piyasa değerinin altındaki gayrimenkul ve araçları her gün tarar.',
     desc:'Ucuz fırsatı ilanlar arasında kaybolmadan bulmak için günlük fırsat radarı.',
     detail:'UYAP icra ve banka ilanlarını tarayıp piyasa değerine göre indirimli olanları öne çıkarır. Takip listesi için giriş isteğe bağlıdır.',
     primary:['Canlı demoyu aç','https://emlak-radar.vercel.app'], secondary:null
   },
   {
-    icon:'MR', name:'Malzeme Robotu', status:'Live demo', state:'active', area:'naval', category:'Piping BOM', added:true,
-    availability:'Vercel production • canlı',
+    icon:'MR', name:'Malzeme Robotu', status:'Canlı demo', state:'active', area:'naval', category:'Boru Malzeme Listesi', added:true,
+    availability:'Vercel’de yayında',
     summary:'Sınıf, akışkan ve sisteme göre gemi boru malzeme listesini (valf, conta, cıvata, kelepçe) çıkarır.',
-    desc:'Tersane ve yat projelerinde BOM hazırlamayı saatlerden dakikalara indiren seçim rehberi.',
+    desc:'Tersane ve yat projelerinde malzeme listesi hazırlamayı saatlerden dakikalara indiren seçim rehberi.',
     detail:'Klas kuralı, akışkan ve sistem seçimine göre Econosto kataloğundan valf önerir; conta, cıvata ve kelepçe kalemlerini proje bazında listeler.',
     primary:['Canlı demoyu aç','https://malzeme-robotu.vercel.app'], secondary:null
   },
   {
-    icon:'SL', name:'Strategy Lab', status:'Live demo', state:'active', area:'trading', category:'Backtest Research', added:true,
-    availability:'Vercel production • canlı işlem kapalı',
+    icon:'SL', name:'Strategy Lab', status:'Canlı demo', state:'active', area:'trading', category:'Backtest Araştırması', added:true,
+    availability:'Vercel’de yayında • canlı işlem kapalı',
     summary:'Trading stratejilerini canlı paraya dokunmadan geçmiş veride test eden araştırma paneli.',
     desc:'Fikirden önce kanıt: stratejiyi backtest ile ölç, sonra karar ver.',
-    detail:'AI destekli strateji araştırma ve backtest paneli. Canlı işlem bilinçli olarak kapalıdır, yalnızca araştırma amaçlıdır.',
+    detail:'Yapay zekâ destekli strateji araştırma ve backtest paneli. Canlı işlem bilinçli olarak kapalıdır, yalnızca araştırma amaçlıdır.',
     primary:['Canlı demoyu aç','https://strategy-lab-blue.vercel.app'], secondary:null
   },
   {
-    icon:'PM', name:'PropMatch', status:'Live demo', state:'active', area:'trading', category:'Session Risk Calculator', added:true,
-    availability:'Vercel production • veriler tarayıcıda kalır',
+    icon:'PM', name:'PropMatch', status:'Canlı demo', state:'active', area:'trading', category:'Seans Risk Hesaplayıcı', added:true,
+    availability:'Vercel’de yayında • veriler tarayıcıda kalır',
     summary:'Prop firma challenge’larında her işlemin dolar riskini Masaniello mantığıyla hesaplar.',
     desc:'Seans ve hesap limitlerini aşmadan risk boyutlandırması yapan hesaplayıcı.',
     detail:'Masaniello tabanlı seans risk makinesi; seans/hesap limitlerini izler ve küçük bir altın pozisyonuyla hedge senaryosu modeller. Yatırım tavsiyesi değildir.',
     primary:['Canlı demoyu aç','https://propmatch-zeta.vercel.app'], secondary:null
   },
   {
-    icon:'HP', name:'Hedge Prop Takip', status:'Live demo', state:'active', area:'trading', category:'Prop Account Tracker', added:true,
-    availability:'Vercel production • demo modu',
-    summary:'Farklı firmalardaki eşleşmiş prop hesaplarının bakiye, max loss ve günlük P/L durumunu tek ekranda izler.',
+    icon:'HP', name:'Hedge Prop Takip', status:'Canlı demo', state:'active', area:'trading', category:'Prop Hesap Takibi', added:true,
+    availability:'Vercel’de yayında • demo modu',
+    summary:'Farklı firmalardaki eşleşmiş prop hesaplarının bakiye, maksimum kayıp ve günlük kâr/zarar durumunu tek ekranda izler.',
     desc:'Hedge eşleşmelerinde güvenli lot önerisi veren hesap takip paneli.',
     detail:'Hesap bakiyesi, maksimum kayıp, günlük kâr/zarar ve açık pozisyonları takip eder; eşleşmiş hesaplar için güvenli işlem büyüklüğü önerir.',
     primary:['Canlı demoyu aç','https://hedge-takip.vercel.app'], secondary:null
   },
   {
-    icon:'YK', name:'YorumKart', status:'Live beta', state:'pilot', area:'growth', category:'Google Review Growth', added:true,
-    availability:'Vercel production • 14 gün ücretsiz',
+    icon:'YK', name:'YorumKart', status:'Canlı beta', state:'pilot', area:'growth', category:'Google Yorum Artırma', added:true,
+    availability:'Vercel’de yayında • 14 gün ücretsiz',
     summary:'QR/NFC kart ve WhatsApp mesajıyla işletmelerin müşterilerinden Google yorumu toplamasını sağlar.',
     desc:'Memnun müşteriyi yoruma, şikâyeti Google’a düşmeden önce geri bildirime çeviren panel.',
     detail:'Masadaki QR/NFC stand müşteriyi Google yorum ekranına götürür; WhatsApp hatırlatması ve özel not paneli içerir. Google İşletme Profili kurallarına uygun tasarlanmıştır.',
     primary:['Canlı demoyu aç','https://yorumkart.vercel.app'], secondary:null
   },
   {
-    icon:'AR', name:'AppRadar', status:'Live demo', state:'active', area:'media', category:'App Update Guide', added:true,
-    availability:'Vercel production • canlı',
+    icon:'AR', name:'AppRadar', status:'Canlı demo', state:'active', area:'media', category:'Uygulama Güncelleme Rehberi', added:true,
+    availability:'Vercel’de yayında',
     summary:'Popüler uygulamaların yeni sürümlerinde gerçekte neyin değiştiğini sade dille özetler.',
     desc:'Teknik sürüm notlarını eleyip işe yarayan değişiklikleri gösteren rehber.',
     detail:'Chrome, WhatsApp, Notion gibi uygulamaların yeni özelliklerini ve gözden kaçan ipuçlarını kart kart anlatır.',
     primary:['Canlı demoyu aç','https://app-radar-teal.vercel.app'], secondary:null
   },
   {
-    icon:'DK', name:'Dert Kavanozu', status:'Live demo', state:'active', area:'social', category:'Anonymous Empathy', added:true,
-    availability:'Vercel production • anonim',
+    icon:'DK', name:'Dert Kavanozu', status:'Canlı demo', state:'active', area:'social', category:'Anonim Empati', added:true,
+    availability:'Vercel’de yayında • anonim',
     summary:'Derdini anonim bırakıp kavanozdan bir başkasının hikâyesini çektiğin empati deneyi.',
     desc:'Yargısız, isimsiz, insan insana küçük bir dayanışma alanı.',
     detail:'Kullanıcı önce kendi derdini bırakır, sonra başka birinin hikâyesine destek mesajı yazar. Profesyonel veya acil yardım hizmeti değildir.',
     primary:['Canlı demoyu aç','https://dert-kavanozu.vercel.app'], secondary:null
   },
   {
-    icon:'SK', name:'SketchTrip', status:'Live demo', state:'active', area:'social', category:'Travel Sketchbook', added:true,
-    availability:'Vercel production • canlı',
+    icon:'SK', name:'SketchTrip', status:'Canlı demo', state:'active', area:'social', category:'Seyahat Eskiz Defteri', added:true,
+    availability:'Vercel’de yayında',
     summary:'Gezi fotoğraflarını akrilik, suluboya ya da karakalem tarzında bir seyahat defterine dönüştürür.',
     desc:'Fotoğraflardan gezi albümü kurar, her sayfaya sanat tarzı ve not ekletir, albümü PDF olarak indirtir.',
     detail:'Galeriden toplu seçilen fotoğraflarla gezi albümü oluşturur. Her sayfaya beş tarzdan biri uygulanır (akrilik, Ege suluboya, karakalem, retro polaroid, pastel guaj) ve kaydırıcıyla orijinal fotoğrafla karşılaştırılır. Sayfalara başlık ve not eklenir, albüm defter görünümünde PDF olarak yazdırılır. Demoda albümler kaydedilmez, sayfa yenilenince sıfırlanır.',
     primary:['Canlı demoyu aç','https://sketchtrip.vercel.app'], secondary:null
   },
   {
-    icon:'KM', name:'KM Takip', status:'Live internal', state:'active', area:'productivity', category:'Vehicle Mileage Tracking', added:true,
-    availability:'Vercel production • iç kullanım',
+    icon:'KM', name:'KM Takip', status:'İç kullanım', state:'active', area:'productivity', category:'Araç Km Takibi', added:true,
+    availability:'Vercel’de yayında • iç kullanım',
     summary:'Ortak kullanılan şirket aracında yolculuk, teslim ve yakıt alımlarını kaydedip km dağılımını hesaplar.',
     desc:'Günlük iş payı ile kişisel kilometreyi ayıran, yakıt karşılığını gösteren takip aracı.',
     detail:'Yolculuk ve araç teslimlerini kaydeder, litre bazında yakıt alımlarını tutar; toplam mesafe, günlük iş payı ve kişisel km özetini çıkarır.',
     primary:['Canlı demoyu aç','https://km-takip.vercel.app'], secondary:null
   },
   {
-    icon:'LD', name:'Legal Doc Generator', status:'Bakımda', state:'building', area:'business', category:'Legal Document Drafting', added:true,
+    icon:'LD', name:'Legal Doc Generator', status:'Bakımda', state:'building', area:'business', category:'Hukuki Belge Taslağı', added:true,
     availability:'Yayın linki şu an kapalı • yeniden yayına alınacak',
     summary:'Alacaklı ve borçlu bilgilerinden hukuki belge taslağı oluşturur.',
     desc:'Tekrar eden hukuki yazışmaları şablondan hızlıca hazırlamaya yönelik belge üretici.',
@@ -96,7 +96,7 @@ const products = [
     primary:null, secondary:null
   },
   {
-    icon:'SS', name:'Smart Stylist', status:'Bakımda', state:'building', area:'social', category:'AI Style Assistant', added:true,
+    icon:'SS', name:'Smart Stylist', status:'Bakımda', state:'building', area:'social', category:'Yapay Zekâ Stil Asistanı', added:true,
     availability:'Yayın linki şu an kapalı • yeniden yayına alınacak',
     summary:'Kıyafet ve kombin seçiminde öneri veren stil asistanı.',
     desc:'Gardıroptaki parçalardan kombin fikri üretmeye yönelik kişisel stil aracı.',
@@ -104,7 +104,7 @@ const products = [
     primary:null, secondary:null
   },
   {
-    icon:'VK', name:'Viennalife NFC Kart', status:'Live demo', state:'active', area:'business', areaLabel:'Business Tools', category:'NFC & Digital Identity',
+    icon:'VK', name:'Viennalife NFC Kart', status:'Canlı demo', state:'active', area:'business', category:'NFC Dijital Kartvizit',
     availability:'GitHub Pages • canlı demo',
     summary:'Tek dokunuşla rehbere kaydedilen NFC ve QR destekli mobil dijital kartvizit.',
     desc:'Fiziksel kartvizit ihtiyacını ortadan kaldıran, hızlı vCard indirme ve iletişim özellikli NFC kart çözümü.',
@@ -112,170 +112,170 @@ const products = [
     primary:['Canlı demoyu aç','https://erdempirci.github.io/viennalife-kart/'], secondary:null
   },
   {
-    icon:'SR', name:'ShipReady', status:'Live demo', state:'active', area:'business', areaLabel:'Business Tools', category:'App Release Operations',
-    availability:'Vercel production • canlı',
+    icon:'SR', name:'ShipReady', status:'Canlı demo', state:'active', area:'business', category:'Uygulama Yayın Süreci',
+    availability:'Vercel’de yayında',
     summary:'App Store ve Google Play yayın sürecini tek kontrol akışına dönüştürür.',
-    desc:'Mobil uygulama yayınlamayı teknik bir labirent olmaktan çıkaran release operasyon aracı.',
-    detail:'Build, mağaza gereksinimleri, yayın hazırlığı ve release kontrol noktalarını tek yerde anlaşılır hale getirir.',
+    desc:'Mobil uygulama yayınlamayı teknik bir labirent olmaktan çıkaran yayın süreci aracı.',
+    detail:'Derleme, mağaza gereksinimleri, yayın hazırlığı ve yayın kontrol noktalarını tek yerde anlaşılır hale getirir.',
     primary:['Canlı demoyu aç','https://shipready-mu.vercel.app'], secondary:null
   },
   {
-    icon:'JF', name:'JobFit', status:'Live demo', state:'active', area:'career', areaLabel:'Career', category:'Job Application Assistant',
-    availability:'Vercel production • canlı',
+    icon:'JF', name:'JobFit', status:'Canlı demo', state:'active', area:'career', category:'İş Başvuru Asistanı',
+    availability:'Vercel’de yayında',
     summary:'CV ile iş ilanını karşılaştırıp başvuru uyumunu ve eksik noktaları hızlıca gösterir.',
     desc:'İş başvurusu öncesi “bu ilana ne kadar uyuyorum?” sorusuna hızlı ve somut cevap verir.',
     detail:'CV metni ile iş ilanını karşılaştırır; 0–100 eşleşme skoru, güçlü anahtar kelimeler ve başvuru önerileri üretir.',
     primary:['Canlı demoyu aç','https://job-fit-one.vercel.app'], secondary:null
   },
   {
-    icon:'IF', name:'InternFlow', status:'Live demo', state:'active', area:'career', areaLabel:'Career', category:'Internship Matching',
-    availability:'Vercel production • canlı',
+    icon:'IF', name:'InternFlow', status:'Canlı demo', state:'active', area:'career', category:'Staj Eşleştirme',
+    availability:'Vercel’de yayında',
     summary:'Mühendislik öğrencileri ile şirketlerin staj fırsatlarını yapay zeka ile eşleştirir.',
     desc:'Türkiye odaklı mühendislik staj eşleştirme ve yerleştirme platformu.',
     detail:'Öğrenci profili, yetenekler, bölüm, şehir ve şirket ihtiyaçlarını yapay zeka algoritması ile bir araya getirerek staj eşleşmesi sağlar.',
     primary:['Canlı demoyu aç','https://intern-flow-eta.vercel.app'], secondary:null
   },
   {
-    icon:'MF', name:'MarineFlow', status:'Live demo', state:'active', area:'naval', areaLabel:'Naval Engineering', category:'Hydraulic Calculation',
-    availability:'Vercel production • canlı',
-    summary:'Marine piping hatlarında basınç kaybı ve gerekli pompa basma yüksekliğini hızlıca hesaplar.',
-    desc:'Tek boru hattı için Darcy-Weisbach, fitting kayıpları ve toplam head hesabını tek ekranda toplar.',
-    detail:'Debi, çap, uzunluk, fitting ve statik yükseklik girdilerinden major/minor kayıplar ve gerekli pompa basma yüksekliği üretir.',
+    icon:'MF', name:'MarineFlow', status:'Canlı demo', state:'active', area:'naval', category:'Hidrolik Hesap',
+    availability:'Vercel’de yayında',
+    summary:'Gemi boru hatlarında basınç kaybı ve gerekli pompa basma yüksekliğini hızlıca hesaplar.',
+    desc:'Tek boru hattı için Darcy-Weisbach, fitting kayıpları ve toplam basma yüksekliği hesabını tek ekranda toplar.',
+    detail:'Debi, çap, uzunluk, fitting ve statik yükseklik girdilerinden sürtünme ve yerel kayıplar ve gerekli pompa basma yüksekliği üretir.',
     primary:['Canlı demoyu aç','https://marine-flow-tau.vercel.app'], secondary:null
   },
   {
-    icon:'FL', name:'ForexLab', status:'Live demo', state:'active', area:'trading', areaLabel:'Trading', category:'Strategy & Signal Lab',
-    availability:'Vercel production • canlı',
-    summary:'H1 kapanış bazlı forex strateji sinyallerini, webhook ve dashboard akışında test eder.',
+    icon:'FL', name:'ForexLab', status:'Canlı demo', state:'active', area:'trading', category:'Strateji ve Sinyal Laboratuvarı',
+    availability:'Vercel’de yayında',
+    summary:'H1 kapanış bazlı forex strateji sinyallerini, webhook ve panel akışında test eder.',
     desc:'Manuel stratejiyi ölçülebilir ve tekrar test edilebilir bir araştırma sistemine dönüştüren trading laboratuvarı.',
     detail:'H1 EBP sinyallerini TradingView Pine ile yakalar, webhook üzerinden sunucuda doğrular ve canlı panelde sunar.',
     primary:['Canlı demoyu aç','https://forex-lab-nine.vercel.app'], secondary:null
   },
   {
-    icon:'TR', name:'TradeDeck', status:'Live demo', state:'active', area:'trading', areaLabel:'Trading', category:'Account Risk Monitor',
-    availability:'Vercel production • canlı',
-    summary:'MT4, MT5 ve cTrader hesaplarını equity, günlük P&L ve drawdown açısından tek panelde izler.',
+    icon:'TR', name:'TradeDeck', status:'Canlı demo', state:'active', area:'trading', category:'Hesap Risk Takibi',
+    availability:'Vercel’de yayında',
+    summary:'MT4, MT5 ve cTrader hesaplarını özsermaye, günlük kâr/zarar ve drawdown açısından tek panelde izler.',
     desc:'Prop ve kişisel trading hesaplarının risk kurallarını mobil odaklı tek ekranda toplar.',
-    detail:'Portföy equity, günlük P&L, hesap kartları ve drawdown kullanımını tek ekranda takip eder.',
+    detail:'Portföy özsermayesi, günlük kâr/zarar, hesap kartları ve drawdown kullanımını tek ekranda takip eder.',
     primary:['Canlı demoyu aç','https://tradedeck-one.vercel.app'], secondary:null
   },
   {
-    icon:'SM', name:'SpecMatch', status:'Live demo', state:'active', area:'business', areaLabel:'Business Tools', category:'Technical Specification Matcher',
-    availability:'Vercel production • canlı',
+    icon:'SM', name:'SpecMatch', status:'Canlı demo', state:'active', area:'business', category:'Teknik Şartname Eşleştirme',
+    availability:'Vercel’de yayında',
     summary:'Teknik şartname ve ürün gereksinimlerini otomatik olarak karşılaştırıp eşleştirir.',
     desc:'Mühendislik ve ihale süreçlerinde şartname uyumluluk analizini hızlandıran karar aracı.',
     detail:'Şartname maddeleri ile ürün teknik föylerini eşleştirerek uygunluk ve sapma raporu üretir.',
     primary:['Canlı demoyu aç','https://specmatch-nine.vercel.app'], secondary:null
   },
   {
-    icon:'ST', name:'SpoolTrack', status:'Live demo', state:'active', area:'naval', areaLabel:'Naval Engineering', category:'Production Tracking',
-    availability:'Vercel production • canlı PWA',
-    summary:'Spool ve ISO üretimini zone, sistem, revizyon ve durum bazında sahadan takip eder.',
+    icon:'ST', name:'SpoolTrack', status:'Canlı demo', state:'active', area:'naval', category:'Üretim Takibi',
+    availability:'Vercel’de yayında • telefona kurulabilir',
+    summary:'Spool ve ISO üretimini bölge, sistem, revizyon ve durum bazında sahadan takip eder.',
     desc:'Gemi ve yat projelerinde mekanik imalat ilerlemesini sahadan takip etmeye yönelik mobil araç.',
-    detail:'Üretim ilerlemesini sistem, zone, spool ve ISO bazında sahadan telefondan takip etmeyi sağlar.',
+    detail:'Üretim ilerlemesini sistem, bölge, spool ve ISO bazında sahadan telefondan takip etmeyi sağlar.',
     primary:['Canlı demoyu aç','https://spooltrack-coral.vercel.app'], secondary:null
   },
   {
-    icon:'PA', name:'P&ID Analyst', status:'Live demo', state:'active', area:'naval', areaLabel:'Naval Engineering', category:'Technical Document Analysis',
-    availability:'Vercel production • canlı',
+    icon:'PA', name:'P&ID Analyst', status:'Canlı demo', state:'active', area:'naval', category:'Teknik Doküman Analizi',
+    availability:'Vercel’de yayında',
     summary:'P&ID PDF’lerini analiz edip ekipman, hat ve malzeme ilişkilerini daha hızlı incelemeye yardımcı olur.',
-    desc:'Naval engineering ekipleri için P&ID inceleme ve ilk malzeme çıkarım aracıdır.',
+    desc:'Gemi mühendisliği ekipleri için P&ID inceleme ve ilk malzeme çıkarım aracıdır.',
     detail:'P&ID PDF analizi ve malzeme listesi çıkarma süreçlerindeki manuel emeği azaltır.',
     primary:['Canlı demoyu aç','https://pid-analist.vercel.app'], secondary:null
   },
   {
-    icon:'TD', name:'TeacherDesk', status:'Live demo', state:'active', area:'education', areaLabel:'Education', category:'Teacher Operations',
-    availability:'Vercel production • canlı',
+    icon:'TD', name:'TeacherDesk', status:'Canlı demo', state:'active', area:'education', category:'Öğretmen İş Takibi',
+    availability:'Vercel’de yayında',
     summary:'Öğretmenlerin ders, nöbet ve görevlendirme listelerini tek yerde takip etmesini kolaylaştırır.',
     desc:'Öğretmenin günlük okul planını tek ekranda görünür hale getiren takip aracı.',
     detail:'Ders listeleri, nöbet planı ve öğretmen görevlendirmelerini tek yerde toplar.',
     primary:['Canlı demoyu aç','https://schoolflow-ai.vercel.app'], secondary:null
   },
   {
-    icon:'MB', name:'MindBack', status:'Live demo', state:'active', area:'social', areaLabel:'Social & Everyday', category:'Focus Awareness',
-    availability:'Vercel production • canlı PWA',
+    icon:'MB', name:'MindBack', status:'Canlı demo', state:'active', area:'social', category:'Odak Farkındalığı',
+    availability:'Vercel’de yayında • telefona kurulabilir',
     summary:'Zihnin dağıldığını tek dokunuşla kaydedip tekrar mevcut işe dönmeyi kolaylaştırır.',
     desc:'Dikkat dağınıklığını bastırmak yerine fark edip “sonra” listesine park eden kişisel odak aracı.',
     detail:'Günün tek odağı, tek dokunuşla zihin dağılması kaydı ve 7 günlük metrikler sunar.',
     primary:['Canlı demoyu aç','https://mindback-navy.vercel.app'], secondary:null
   },
   {
-    icon:'RT', name:'Rutin', status:'Live demo', state:'active', area:'social', areaLabel:'Social & Everyday', category:'Habit & Routine Tracking',
-    availability:'Vercel production • canlı PWA',
+    icon:'RT', name:'Rutin', status:'Canlı demo', state:'active', area:'social', category:'Alışkanlık ve Rutin Takibi',
+    availability:'Vercel’de yayında • telefona kurulabilir',
     summary:'Günlük alışkanlık, seri, kilo ve günün odağını tek mobil akışta takip eder.',
     desc:'Karmaşık planlama yerine günlük rutinin görülmesini ve tamamlanmasını kolaylaştırır.',
-    detail:'Günlük alışkanlık listesi, tamamlanma oranı, streak ve kilo takibi sunar.',
+    detail:'Günlük alışkanlık listesi, tamamlanma oranı, seri ve kilo takibi sunar.',
     primary:['Canlı demoyu aç','https://rutin-drab.vercel.app'], secondary:null
   },
   {
-    icon:'KP', name:'Kapış Live', status:'Live beta', state:'pilot', area:'social', areaLabel:'Social & Everyday', category:'Social Prediction',
-    availability:'Vercel production • canlı beta',
+    icon:'KP', name:'Kapış Live', status:'Canlı beta', state:'pilot', area:'social', category:'Sosyal Tahmin',
+    availability:'Vercel’de yayında • beta',
     summary:'İki seçenek arasında hızlı tahmin/oy verme deneyimini canlı eşleşmelerle test eder.',
     desc:'Sağa/sola seçim mantığını sosyal tahmin ve karşılaştırma deneyimine dönüştüren canlı beta.',
     detail:'Profiller, oylar ve eşleşmeler üzerinden kullanıcı davranışını ölçen sosyal tahmin aracı.',
     primary:['Canlı betayı aç','https://kapis-live.vercel.app'], secondary:null
   },
   {
-    icon:'KN', name:'Kalori Notu', status:'Live demo', state:'active', area:'social', areaLabel:'Social & Everyday', category:'Personal Tracking',
-    availability:'Vercel production • canlı',
+    icon:'KN', name:'Kalori Notu', status:'Canlı demo', state:'active', area:'social', category:'Kişisel Takip',
+    availability:'Vercel’de yayında',
     summary:'Yemeğin fotoğrafından yaklaşık kalori tahminiyle hızlı günlük kayıt oluşturur.',
     desc:'Kalori takibini uzun formlar yerine hızlı fotoğraf kaydına indiren kişisel takip aracı.',
     detail:'Günlük yeme içme farkındalığını düşük sürtünmeli bir kayıt alışkanlığına dönüştürür.',
     primary:['Canlı demoyu aç','https://kalori-notu.vercel.app'], secondary:null
   },
   {
-    icon:'MP', name:'MutfakPlan', status:'Live demo', state:'active', area:'social', areaLabel:'Social & Everyday', category:'Home Utility',
-    availability:'Vercel production • canlı',
+    icon:'MP', name:'MutfakPlan', status:'Canlı demo', state:'active', area:'social', category:'Ev Yardımcısı',
+    availability:'Vercel’de yayında',
     summary:'Evdeki malzemelerden ne pişirilebileceğini gösterir ve eksikleri alışveriş listesine dönüştürür.',
     desc:'“Bugün ne pişirsem?” sorusunu birkaç dokunuşta plana dönüştüren günlük yaşam aracı.',
     detail:'Evdeki malzemeleri değerlendirip tarifler önerir ve eksik ürünleri listeye ekler.',
     primary:['Canlı demoyu aç','https://yemek-fikirleri.vercel.app'], secondary:null
   },
   {
-    icon:'OT', name:'Oyun Alanı Takip', status:'Live demo', state:'active', area:'business', areaLabel:'Business Tools', category:'Venue Operations',
-    availability:'Vercel production • canlı PWA',
+    icon:'OT', name:'Oyun Alanı Takip', status:'Canlı demo', state:'active', area:'business', category:'İşletme Operasyonları',
+    availability:'Vercel’de yayında • telefona kurulabilir',
     summary:'Çocuk oyun alanlarında giriş-çıkış, süre ve günlük operasyon takibini telefondan kolaylaştırır.',
     desc:'Oyun alanı işletmelerinin masa başı yerine sahadan yönetilmesine yardımcı olan mobil operasyon uygulaması.',
     detail:'Çocukların giriş-çıkış akışı, kullanım süresi ve günlük işletme takibini tek ekranda toplar.',
     primary:['Canlı demoyu aç','https://oyun-alani.vercel.app'], secondary:null
   },
   {
-    icon:'PDF', name:'PDF Düzenleyici', status:'Live demo', state:'active', area:'productivity', areaLabel:'Productivity', category:'Document Tool',
-    availability:'Vercel production • canlı',
+    icon:'PDF', name:'PDF Düzenleyici', status:'Canlı demo', state:'active', area:'productivity', category:'Belge Aracı',
+    availability:'Vercel’de yayında',
     summary:'PDF içindeki metinleri çıkarmaya, incelemeye ve düzenleme akışını hızlandırmaya yardımcı olur.',
     desc:'Tarayıcı tabanlı PDF görüntüleme, metin çıkarma ve düzenleme aracı.',
     detail:'PDF sayfalarındaki metinleri çıkarıp düzenleme süreçlerini kolaylaştırır.',
     primary:['Canlı demoyu aç','https://pdf-duzenliyici.vercel.app'], secondary:null
   },
   {
-    icon:'RV', name:'Review Analyzer', status:'Live demo', state:'active', area:'growth', areaLabel:'Growth', category:'Customer Insight',
-    availability:'Vercel production • canlı demo',
+    icon:'RV', name:'Review Analyzer', status:'Canlı demo', state:'active', area:'growth', category:'Müşteri İçgörüsü',
+    availability:'Vercel’de yayında • demo',
     summary:'Müşteri yorumlarını inceleyip tekrar eden sorunları ve ürün sinyallerini görünür hale getirir.',
     desc:'Ham yorumları ürün kararına dönüşebilecek müşteri içgörülerine çevirir.',
-    detail:'Tekrar eden pain point, olumlu sinyal ve ürün geliştirme fırsatlarını raporlar.',
+    detail:'Tekrar eden sorunları, olumlu sinyalleri ve ürün geliştirme fırsatlarını raporlar.',
     primary:['Canlı demoyu aç','https://proof-coral-two.vercel.app'], secondary:null
   },
   {
-    icon:'GE', name:'Growth Engine', status:'Live internal', state:'active', area:'growth', areaLabel:'Growth', category:'Portfolio Growth Operations',
-    availability:'Vercel production • internal MVP',
-    summary:'Project Factory ürünleri için growth, SEO, social ve kampanya çalışmalarını tek panelde toplar.',
-    desc:'Portföy genelinde büyüme işlerini proje bazında görünür hale getiren ortak growth paneli.',
-    detail:'Proje bazlı skorlar, CMO ajanları ve günlük brief alanı sunar.',
+    icon:'GE', name:'Growth Engine', status:'İç kullanım', state:'active', area:'growth', category:'Portföy Büyüme Operasyonları',
+    availability:'Vercel’de yayında • iç kullanım, ilk sürüm',
+    summary:'Project Factory ürünleri için büyüme, SEO, sosyal medya ve kampanya çalışmalarını tek panelde toplar.',
+    desc:'Portföy genelinde büyüme işlerini proje bazında görünür hale getiren ortak büyüme paneli.',
+    detail:'Proje bazlı skorlar, pazarlama ajanları ve günlük özet alanı sunar.',
     primary:['Canlı paneli aç','https://project-factory-growth-engine.vercel.app'], secondary:null
   },
   {
-    icon:'YT', name:'YouTube Translator', status:'Beta', state:'pilot', area:'media', areaLabel:'Media', category:'Voice & Translation',
+    icon:'YT', name:'YouTube Translator', status:'Beta', state:'pilot', area:'media', category:'Seslendirme ve Çeviri',
     availability:'Deneme sürümü • Windows + Chrome',
     summary:'İngilizce YouTube videolarını izlerken Türkçe seslendirme üretir.',
     desc:'Gerçek zamanlıya yakın Türkçe dublaj prototipi.',
-    detail:'Konuşmayı yakalayıp Türkçe ses üretmek için yerel model ve TTS akışı kullanır.',
+    detail:'Konuşmayı yakalayıp Türkçe ses üretmek için yerel model ve metinden sese (TTS) akışı kullanır.',
     primary:['Deneme sürümünü indir','/downloads/YouTube-Translator-Beta-0.3.1.zip'],
     secondary:['Geri bildirim','mailto:hello@trendflowapp.com?subject=YouTube%20Translator%20Beta%20Geri%20Bildirim'],
     downloadPending:false
   },
   {
-    icon:'AV', name:'Answer Visibility', status:'Pilot', state:'pilot', area:'growth', areaLabel:'Growth', category:'Brand Visibility',
-    availability:'Müşteri pilotu aktif • public app henüz yok',
+    icon:'AV', name:'Answer Visibility', status:'Pilot', state:'pilot', area:'growth', category:'Marka Görünürlüğü',
+    availability:'Müşteri pilotu aktif • herkese açık sürüm henüz yok',
     summary:'Bir markanın cevap motorlarında rakiplere karşı ne kadar görünür olduğunu ölçer.',
     desc:'ChatGPT ve benzeri motorlardaki marka görünürlüğünü kıyaslayan analiz sistemi.',
     detail:'Marka ve rakip bazında görünürlük sorguları üreterek raporlar.',
@@ -283,25 +283,25 @@ const products = [
     primary:null, secondary:null
   },
   {
-    icon:'UG', name:'UGC Engine', status:'Live test', state:'pilot', area:'growth', areaLabel:'Growth', category:'Customer Acquisition',
-    availability:'Gerçek outreach üzerinde test ediliyor',
+    icon:'UG', name:'UGC Engine', status:'Canlı test', state:'pilot', area:'growth', category:'Müşteri Kazanımı',
+    availability:'Gerçek müşteri mesajlarıyla test ediliyor',
     summary:'Marka bulma, mesaj hazırlama ve takip işini tek satış akışında toplar.',
     desc:'Küçük markalar için UGC fırsatı bulma ve takip operasyonunu hızlandırır.',
-    detail:'Lead bulma ve kişiselleştirilmiş outreach yönetimini tek akışta toplar.',
+    detail:'Potansiyel müşteri bulma ve kişiselleştirilmiş mesaj takibini tek akışta toplar.',
     waitlist:'Pilota katıl',
     primary:null, secondary:null
   },
   {
-    icon:'LO', name:'LifeOS', status:'Building', state:'building', area:'productivity', areaLabel:'Productivity', category:'Focus & Prioritization',
-    availability:'Geliştirme aşamasında • public app henüz yok',
+    icon:'LO', name:'LifeOS', status:'Geliştiriliyor', state:'building', area:'productivity', category:'Odak ve Önceliklendirme',
+    availability:'Geliştirme aşamasında • herkese açık sürüm henüz yok',
     summary:'Hangi projeye devam edip hangisini durdurman gerektiğini görünür hale getirir.',
-    desc:'Projeleri sıralayan, gerektiğinde STOP / GO kararı veren odak sistemi.',
-    detail:'Idea Vault, Score ve STOP/GO akışıyla daha fazla iş bitirmeyi hedefler.',
+    desc:'Projeleri sıralayan, gerektiğinde DUR / DEVAM kararı veren odak sistemi.',
+    detail:'Fikir kasası, puanlama ve DUR/DEVAM akışıyla daha fazla iş bitirmeyi hedefler.',
     waitlist:'Çıkınca haber ver',
     primary:null, secondary:null
   },
   {
-    icon:'MT', name:'MailTask', status:'Beta', state:'local', area:'productivity', areaLabel:'Productivity', category:'Email Productivity',
+    icon:'MT', name:'MailTask', status:'Beta', state:'local', area:'productivity', category:'E-posta Verimliliği',
     availability:'Deneme sürümü • Windows + Outlook',
     summary:'Outlook maillerini görev, öncelik ve takip listesine dönüştürür.',
     desc:'Mail trafiğini yapılacak işe çeviren yerel masaüstü yardımcısı.',
@@ -312,7 +312,7 @@ const products = [
     downloadPending:true
   },
   {
-    icon:'TF', name:'TrendFlow', status:'Product', state:'active', area:'growth', areaLabel:'Growth', category:'Market Intelligence',
+    icon:'TF', name:'TrendFlow', status:'Yayında', state:'active', area:'growth', category:'Pazar İstihbaratı',
     availability:'Web sitesi aktif',
     summary:'Trend, uygulama ve ürün fırsatlarını keşfetmek için sinyalleri tek merkezde toplar.',
     desc:'Yeni fırsatları araştırmayı hızlandıran pazar keşif ürünü.',
@@ -320,16 +320,16 @@ const products = [
     primary:['Web sitesini aç','https://trendflowapp.com'], secondary:null
   },
   {
-    icon:'MC', name:'Marine Calculation', status:'Toolset', state:'local', area:'naval', areaLabel:'Naval Engineering', category:'Engineering Calculations',
+    icon:'MC', name:'Marine Calculation', status:'Araç seti', state:'local', area:'naval', category:'Mühendislik Hesapları',
     availability:'Hesaplama araç seti • web demosu henüz yok',
     summary:'Gemi ve yat projelerindeki mühendislik hesaplarını küçük araçlara dönüştürür.',
-    desc:'Naval engineering hesaplarını hızlandırmak için geliştirilen araç seti.',
+    desc:'Gemi mühendisliği hesaplarını hızlandırmak için geliştirilen araç seti.',
     detail:'Tekrar eden mühendislik hesaplarını standartlaştırmak için geliştirilmektedir.',
     waitlist:'Erken erişim iste',
     primary:null, secondary:null
   },
   {
-    icon:'DA', name:'DosyaAsistanı', status:'Local', state:'local', area:'productivity', areaLabel:'Productivity', category:'Document Automation',
+    icon:'DA', name:'DosyaAsistanı', status:'Yerel', state:'local', area:'productivity', category:'Belge Otomasyonu',
     availability:'Yerel masaüstü aracı • web üzerinden açılmaz',
     summary:'Teknik dosyaları başlık ve antet bilgilerine göre otomatik isimlendirir ve sınıflandırır.',
     desc:'Dağınık teknik dokümanları sınıflandıran yerel dosya düzenleme yardımcısı.',
@@ -388,7 +388,7 @@ const filters = $('#filters'), search = $('#search'), emptyState = $('#empty');
 let currentFilter = 'all';
 
 function esc(s){return String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-const areaLabel = p => AREAS[p.area] || p.areaLabel || '';
+const areaLabel = p => AREAS[p.area] || '';
 
 function setStats(){
   const live = products.filter(isLive).length;
