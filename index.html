@@ -3,160 +3,129 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Project Factory — gerçek problemlere çalışan dijital çözümler. Canlı demoları aç, beta ürünleri dene." />
-  <meta name="theme-color" content="#07080c" />
-  <title>Project Factory — Working Products, Not Slides.</title>
+  <meta name="description" content="Project Factory: gerçek problemlere küçük ama çalışan dijital ürünler. Gemi mühendisliğinden trading'e, iş araçlarından günlük yaşama canlı demolar." />
+  <meta name="theme-color" content="#0a0d12" />
+  <meta property="og:title" content="Project Factory — Sunum değil, çalışan ürün." />
+  <meta property="og:description" content="Gerçek problemlere çalışan dijital ürünler. Canlı demoları aç, beta ürünleri dene." />
+  <meta property="og:type" content="website" />
+  <title>Project Factory — Sunum değil, çalışan ürün.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <div class="noise"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="nav-wrap">
     <div class="nav shell">
-      <a class="brand" href="#top"><span class="brand-mark">PF</span><span>Project Factory</span></a>
-      <nav>
+      <a class="brand" href="#top" aria-label="Project Factory ana sayfa"><span class="brand-mark">PF</span><span>Project Factory</span></a>
+      <nav aria-label="Ana menü">
+        <a href="#new">Yeni</a>
         <a href="#featured">Öne çıkanlar</a>
-        <a href="#products">Ürün alanları</a>
+        <a href="#products">Ürünler</a>
         <a href="#lab">Nasıl çalışır?</a>
       </nav>
-      <a class="nav-cta" href="#products">Ürünleri keşfet <span>↘</span></a>
+      <a class="nav-cta" href="#products">Kataloğu aç <span aria-hidden="true">↘</span></a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero shell">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> CANLI ÜRÜN LABORATUVARI</div>
-        <h1>Sunum değil.<br><span>Çalışan çözüm.</span></h1>
-        <p class="hero-lead">Gerçek problemleri seçiyoruz, hızlıca ürüne dönüştürüyoruz ve çalışan sürümü doğrudan kullanıcıyla buluşturuyoruz.</p>
+        <div class="eyebrow"><span class="pulse"></span> Bağımsız ürün laboratuvarı</div>
+        <h1>Sunum değil.<br><em>Çalışan ürün.</em></h1>
+        <p class="hero-lead">Gerçek ve tekrarlayan problemleri seçiyoruz, küçük ama çalışan bir ürüne dönüştürüyoruz ve doğrudan kullanıcının önüne koyuyoruz. Tersaneden trading masasına, küçük işletmeden çocuk odasına.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#featured">Canlı ürünleri aç <span>↗</span></a>
-          <a class="btn ghost" href="#lab">Nasıl çalışıyoruz?</a>
-        </div>
-        <div class="trust-row">
-          <div><strong id="stat-products">25+</strong><span>ürün & prototip</span></div>
-          <div><strong>15+</strong><span>canlı ürün / demo</span></div>
-          <div><strong>9</strong><span>çözüm alanı</span></div>
+          <a class="btn primary" href="#products">Ürünleri keşfet <span aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="#new">Bu ay eklenenler</a>
         </div>
       </div>
 
-      <div class="hero-stage">
-        <div class="stage-glow"></div>
-        <div class="stage-card main-stage">
-          <div class="stage-head">
-            <div><span class="mini-label">FEATURED PRODUCT</span><h3>ShipReady</h3></div>
-            <span class="live-pill"><i></i> LIVE</span>
-          </div>
-          <p>App Store ve Google Play yayın sürecini geliştiriciler için daha anlaşılır ve yönetilebilir hale getiren ürün.</p>
-          <a href="https://shipready.vercel.app" target="_blank" rel="noreferrer">Canlı demoyu aç <span>↗</span></a>
+      <div class="bento" aria-label="Rakamlarla Project Factory">
+        <div class="tile tile-big">
+          <span class="tile-label">Toplam ürün ve prototip</span>
+          <strong id="stat-products">38</strong>
+          <p>Her biri bir problemden doğdu, her biri denenebilir ya da yolda.</p>
         </div>
-        <div class="stage-card float-card fc-one"><span>MarineFlow</span><b>Naval</b></div>
-        <div class="stage-card float-card fc-two"><span>ForexLab</span><b>Trading</b></div>
-        <div class="stage-card float-card fc-three"><span>InternFlow</span><b>Career</b></div>
-        <div class="orbit-line orbit-a"></div>
-        <div class="orbit-line orbit-b"></div>
+        <div class="tile"><span class="tile-label">Canlı demo</span><strong id="stat-live">30</strong></div>
+        <div class="tile"><span class="tile-label">Çözüm alanı</span><strong id="stat-areas">9</strong></div>
+        <div class="tile tile-accent"><span class="tile-label">Son eklenen</span><strong>+<span id="stat-new">10</span></strong><p>Aralık 2026</p></div>
       </div>
     </section>
 
-    <section class="value-strip">
-      <div class="shell value-grid">
-        <div><span>01</span><strong>Problem bul</strong><p>Gerçek, tekrarlayan ve para/zaman kaybettiren noktayı seç.</p></div>
-        <div><span>02</span><strong>Çalışan sürüm çıkar</strong><p>Sunum hazırlamak yerine doğrudan denenebilir ürün üret.</p></div>
-        <div><span>03</span><strong>Gerçek kullanıcıya ver</strong><p>Canlı demo veya beta ile hızlı geri bildirim topla.</p></div>
+    <section class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Gemi mühendisliği</span><span>Trading</span><span>Kariyer</span><span>İş araçları</span><span>Büyüme</span><span>Günlük yaşam</span><span>Eğitim</span><span>Verimlilik</span><span>Medya</span>
+        <span>Gemi mühendisliği</span><span>Trading</span><span>Kariyer</span><span>İş araçları</span><span>Büyüme</span><span>Günlük yaşam</span><span>Eğitim</span><span>Verimlilik</span><span>Medya</span>
       </div>
     </section>
 
-    <section id="featured" class="section shell featured-section">
-      <div class="section-head premium-head">
-        <div><span class="kicker">LIVE NOW</span><h2>Şu an deneyebileceğin ürünler</h2></div>
-        <p>Mockup değil. Butona bas, ürünü aç ve kendin dene.</p>
+    <section id="new" class="section shell">
+      <div class="section-head">
+        <div><span class="kicker">Yeni eklenenler</span><h2>Fabrikadan yeni çıkanlar.</h2></div>
+        <p>Son dönemde yayına aldığımız ürünler. Birine dokun, ne işe yaradığını ve canlı linkini gör.</p>
       </div>
-      <div class="featured-grid">
-        <a class="featured-card featured-hero" href="https://shipready.vercel.app" target="_blank" rel="noreferrer">
-          <div class="featured-top"><span class="product-symbol">SR</span><span class="live-pill"><i></i> CANLI</span></div>
-          <div class="featured-copy"><span class="mini-label">APP RELEASE OPERATIONS</span><h3>ShipReady</h3><p>Mobil uygulamanı mağazaya hazırlama ve yayınlama sürecini daha anlaşılır bir akışa dönüştürür.</p></div>
-          <div class="featured-link">Canlı demoyu aç <span>↗</span></div>
-        </a>
-
-        <!-- InternFlow Öne Çıkan Kartı -->
-        <a class="featured-card" href="https://intern-flow-eta.vercel.app" target="_blank" rel="noreferrer">
-          <div class="featured-top"><span class="product-symbol">IF</span><span class="live-pill"><i></i> CANLI</span></div>
-          <div class="featured-copy"><span class="mini-label">CAREER & AI MATCHING</span><h3>InternFlow</h3><p>Mühendislik stajında yapay zeka destekli akıllı öğrenci, yetkinlik ve sanayi şirketi eşleştirme platformu.</p></div>
-          <div class="featured-link">Canlı demoyu aç <span>↗</span></div>
-        </a>
-
-        <a class="featured-card" href="https://marine-flow-tau.vercel.app" target="_blank" rel="noreferrer">
-          <div class="featured-top"><span class="product-symbol">MF</span><span class="live-pill"><i></i> CANLI</span></div>
-          <div class="featured-copy"><span class="mini-label">NAVAL ENGINEERING</span><h3>MarineFlow</h3><p>Marine piping hatlarında basınç kaybı, fitting kayıpları ve pompa basma yüksekliği hesabını hızlandırır.</p></div>
-          <div class="featured-link">Demoyu aç <span>↗</span></div>
-        </a>
-
-        <!-- ForexLab Öne Çıkan Kartı -->
-        <a class="featured-card" href="https://tradedeck-one.vercel.app" target="_blank" rel="noreferrer">
-          <div class="featured-top"><span class="product-symbol">FL</span><span class="live-pill"><i></i> CANLI</span></div>
-          <div class="featured-copy"><span class="mini-label">TRADING OPERATIONS</span><h3>ForexLab / TradeDeck</h3><p>MT4/MT5 hesaplarını, prop trading kurallarını, risk ve drawdown analizini tek panelde izler.</p></div>
-          <div class="featured-link">Demoyu aç <span>↗</span></div>
-        </a>
-      </div>
+      <div id="new-grid" class="new-grid"></div>
     </section>
 
-    <section id="products" class="section shell products-section">
-      <div class="section-head premium-head">
-        <div><span class="kicker">PRODUCT LIBRARY</span><h2>Çözüm alanları</h2></div>
-        <p>Ürünleri teknolojisine göre değil, çözdüğü probleme ve kullanıldığı alana göre ayırıyoruz.</p>
+    <section id="featured" class="section shell">
+      <div class="section-head">
+        <div><span class="kicker">Şu an canlı</span><h2>Hemen deneyebileceklerin.</h2></div>
+        <p>Mockup değil. Butona bas, ürünü aç, kendin dene.</p>
       </div>
-      <div class="filters" id="filters">
-        <button class="filter active" data-filter="all">Tümü</button>
-        <button class="filter" data-filter="naval">Naval Engineering</button>
-        <button class="filter" data-filter="trading">Trading</button>
-        <button class="filter" data-filter="career">Career</button>
-        <button class="filter" data-filter="business">Business Tools</button>
-        <button class="filter" data-filter="social">Social & Everyday</button>
-        <button class="filter" data-filter="education">Education</button>
-        <button class="filter" data-filter="growth">Growth</button>
-        <button class="filter" data-filter="productivity">Productivity</button>
-        <button class="filter" data-filter="media">Media</button>
+      <div id="featured-grid" class="featured-grid"></div>
+    </section>
+
+    <section id="products" class="section shell">
+      <div class="section-head">
+        <div><span class="kicker">Ürün kütüphanesi</span><h2>Problemine göre bul.</h2></div>
+        <p>Ürünleri teknolojiye göre değil, çözdüğü probleme ve kullanıldığı alana göre ayırıyoruz.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search">
+          <span class="sr-only">Ürünlerde ara</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="search" type="search" placeholder="Ürün, alan veya problem ara…" autocomplete="off" />
+        </label>
+        <div class="filters" id="filters" role="toolbar" aria-label="Alan filtresi"></div>
       </div>
       <div id="product-grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>Bu aramaya uyan ürün yok. Başka bir kelime dene ya da “Tümü”ne dön.</p>
     </section>
 
-    <section id="lab" class="section shell lab-section">
+    <section id="lab" class="section shell">
       <div class="lab-panel">
-        <div class="section-head premium-head lab-head">
-          <div><span class="kicker">THE FACTORY LOOP</span><h2>Fikirden canlı ürüne.</h2></div>
-          <p>Uzun roadmap yok. Küçük ama çalışan ürün, gerçek kullanım ve hızlı karar.</p>
+        <div class="section-head">
+          <div><span class="kicker">Fabrika döngüsü</span><h2>Fikirden canlı ürüne.</h2></div>
+          <p>Uzun yol haritası yok. Küçük ama çalışan ürün, gerçek kullanım, hızlı karar.</p>
         </div>
-        <div class="pipeline">
-          <div><span>01</span><h3>Problemi seç</h3><p>Gerçek kullanıcı davranışından veya kendi işimizdeki sürtünmeden başlarız.</p></div>
-          <div><span>02</span><h3>İlk sürümü çıkar</h3><p>En kritik değeri sağlayan minimum çalışan ürünü yayınlarız.</p></div>
-          <div><span>03</span><h3>Gerçekte test et</h3><p>Demo, beta veya doğrudan kullanım ile hızlı veri ve geri bildirim toplarız.</p></div>
-          <div><span>04</span><h3>Büyüt veya bırak</h3><p>İşe yarıyorsa yatırım yaparız. Yaramıyorsa enerji tüketmesine izin vermeyiz.</p></div>
-        </div>
+        <ol class="pipeline">
+          <li><span>01</span><h3>Problemi seç</h3><p>Gerçek kullanıcı davranışından veya kendi işimizdeki sürtünmeden başlarız.</p></li>
+          <li><span>02</span><h3>İlk sürümü çıkar</h3><p>En kritik değeri veren en küçük çalışan ürünü yayınlarız.</p></li>
+          <li><span>03</span><h3>Gerçekte test et</h3><p>Demo, beta veya doğrudan kullanımla hızlı geri bildirim toplarız.</p></li>
+          <li><span>04</span><h3>Büyüt ya da bırak</h3><p>İşe yarıyorsa yatırım yaparız. Yaramıyorsa enerjiyi başka probleme veririz.</p></li>
+        </ol>
       </div>
     </section>
 
     <section id="about" class="section shell about">
-      <span class="kicker">WHY PROJECT FACTORY</span>
-      <h2>Daha fazla fikir değil.<br><span>Daha fazla çalışan şey.</span></h2>
-      <p>Naval engineering’den trading ve kariyere, günlük yaşamdan iş operasyonlarına kadar gerçek problemlere küçük ama çalışan ürünler çıkaran bağımsız bir üretim alanı.</p>
-      <div class="about-actions"><a class="btn primary" href="#products">Ürünleri incele</a><a class="btn ghost" href="mailto:hello@trendflowapp.com">İletişime geç</a></div>
+      <span class="kicker">Neden Project Factory</span>
+      <h2>Daha fazla fikir değil.<br><em>Daha fazla çalışan şey.</em></h2>
+      <p>Gemi mühendisliğinden trading ve kariyere, günlük yaşamdan iş operasyonlarına kadar gerçek problemlere küçük ama çalışan ürünler çıkaran bağımsız bir üretim alanı. Bir problemin mi var, ya da bir ürünü birlikte denemek mi istiyorsun? Yaz.</p>
+      <div class="about-actions"><a class="btn primary" href="mailto:hello@trendflowapp.com">İletişime geç <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#products">Ürünleri incele</a></div>
     </section>
   </main>
 
   <footer class="shell footer">
     <div><span class="brand-mark mini">PF</span><strong>Project Factory</strong></div>
-    <span>Build less. Solve more. Ship real.</span>
+    <span>Build less. Solve more. Ship real. · © <span id="year">2026</span></span>
   </footer>
 
   <div class="modal" id="product-modal" aria-hidden="true">
     <div class="modal-backdrop" data-close-modal></div>
     <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button class="modal-close" data-close-modal aria-label="Kapat">×</button>
+      <button class="modal-close" data-close-modal aria-label="Kapat"><span aria-hidden="true">✕</span></button>
       <div id="modal-content"></div>
     </article>
   </div>

@@ -1,5 +1,85 @@
 const products = [
   {
+    icon:'TH', name:'Tepe Hanı’nın Misafirleri', status:'Live beta', state:'pilot', area:'education', category:'Çocuk Hikâye Oyunu', added:true,
+    availability:'Vercel production • tablet + telefon',
+    summary:'Çocuğun tablette anlattığı misafiri, ebeveynin telefonda resimli kitapta bulduğu iki cihazlı hikâye oyunu.',
+    desc:'Ürün Stüdyosu’nun ilk ürünü: aile içinde konuşmayı ve hayal gücünü başlatan etkileşimli masal.',
+    detail:'Çocuk tablette kapıdan gelen misafirin hikâyesini anlatır, ebeveyn telefonda okuyup resimli kitapta o misafiri bulur. AI ajan ekibiyle bulunup üretilen ilk ürün.',
+    primary:['Canlı demoyu aç','https://urun-studyosu-ochre.vercel.app'], secondary:null
+  },
+  {
+    icon:'ER', name:'Emlak Radarı', status:'Live beta', state:'pilot', area:'business', category:'İcra & Banka İlanları', added:true,
+    availability:'Vercel production • günlük tarama',
+    summary:'İcra ve kurum ihalelerinde piyasa değerinin altındaki gayrimenkul ve araçları her gün tarar.',
+    desc:'Ucuz fırsatı ilanlar arasında kaybolmadan bulmak için günlük fırsat radarı.',
+    detail:'UYAP icra ve banka ilanlarını tarayıp piyasa değerine göre indirimli olanları öne çıkarır. Takip listesi için giriş isteğe bağlıdır.',
+    primary:['Canlı demoyu aç','https://emlak-radar.vercel.app'], secondary:null
+  },
+  {
+    icon:'MR', name:'Malzeme Robotu', status:'Live demo', state:'active', area:'naval', category:'Piping BOM', added:true,
+    availability:'Vercel production • canlı',
+    summary:'Sınıf, akışkan ve sisteme göre gemi boru malzeme listesini (valf, conta, cıvata, kelepçe) çıkarır.',
+    desc:'Tersane ve yat projelerinde BOM hazırlamayı saatlerden dakikalara indiren seçim rehberi.',
+    detail:'Klas kuralı, akışkan ve sistem seçimine göre Econosto kataloğundan valf önerir; conta, cıvata ve kelepçe kalemlerini proje bazında listeler.',
+    primary:['Canlı demoyu aç','https://malzeme-robotu.vercel.app'], secondary:null
+  },
+  {
+    icon:'SL', name:'Strategy Lab', status:'Live demo', state:'active', area:'trading', category:'Backtest Research', added:true,
+    availability:'Vercel production • canlı işlem kapalı',
+    summary:'Trading stratejilerini canlı paraya dokunmadan geçmiş veride test eden araştırma paneli.',
+    desc:'Fikirden önce kanıt: stratejiyi backtest ile ölç, sonra karar ver.',
+    detail:'AI destekli strateji araştırma ve backtest paneli. Canlı işlem bilinçli olarak kapalıdır, yalnızca araştırma amaçlıdır.',
+    primary:['Canlı demoyu aç','https://strategy-lab-blue.vercel.app'], secondary:null
+  },
+  {
+    icon:'PM', name:'PropMatch', status:'Live demo', state:'active', area:'trading', category:'Session Risk Calculator', added:true,
+    availability:'Vercel production • veriler tarayıcıda kalır',
+    summary:'Prop firma challenge’larında her işlemin dolar riskini Masaniello mantığıyla hesaplar.',
+    desc:'Seans ve hesap limitlerini aşmadan risk boyutlandırması yapan hesaplayıcı.',
+    detail:'Masaniello tabanlı seans risk makinesi; seans/hesap limitlerini izler ve küçük bir altın pozisyonuyla hedge senaryosu modeller. Yatırım tavsiyesi değildir.',
+    primary:['Canlı demoyu aç','https://propmatch-zeta.vercel.app'], secondary:null
+  },
+  {
+    icon:'HP', name:'Hedge Prop Takip', status:'Live demo', state:'active', area:'trading', category:'Prop Account Tracker', added:true,
+    availability:'Vercel production • demo modu',
+    summary:'Farklı firmalardaki eşleşmiş prop hesaplarının bakiye, max loss ve günlük P/L durumunu tek ekranda izler.',
+    desc:'Hedge eşleşmelerinde güvenli lot önerisi veren hesap takip paneli.',
+    detail:'Hesap bakiyesi, maksimum kayıp, günlük kâr/zarar ve açık pozisyonları takip eder; eşleşmiş hesaplar için güvenli işlem büyüklüğü önerir.',
+    primary:['Canlı demoyu aç','https://hedge-takip.vercel.app'], secondary:null
+  },
+  {
+    icon:'YK', name:'YorumKart', status:'Live beta', state:'pilot', area:'growth', category:'Google Review Growth', added:true,
+    availability:'Vercel production • 14 gün ücretsiz',
+    summary:'QR/NFC kart ve WhatsApp mesajıyla işletmelerin müşterilerinden Google yorumu toplamasını sağlar.',
+    desc:'Memnun müşteriyi yoruma, şikâyeti Google’a düşmeden önce geri bildirime çeviren panel.',
+    detail:'Masadaki QR/NFC stand müşteriyi Google yorum ekranına götürür; WhatsApp hatırlatması ve özel not paneli içerir. Google İşletme Profili kurallarına uygun tasarlanmıştır.',
+    primary:['Canlı demoyu aç','https://yorumkart.vercel.app'], secondary:null
+  },
+  {
+    icon:'AR', name:'AppRadar', status:'Live demo', state:'active', area:'media', category:'App Update Guide', added:true,
+    availability:'Vercel production • canlı',
+    summary:'Popüler uygulamaların yeni sürümlerinde gerçekte neyin değiştiğini sade dille özetler.',
+    desc:'Teknik sürüm notlarını eleyip işe yarayan değişiklikleri gösteren rehber.',
+    detail:'Chrome, WhatsApp, Notion gibi uygulamaların yeni özelliklerini ve gözden kaçan ipuçlarını kart kart anlatır.',
+    primary:['Canlı demoyu aç','https://app-radar-teal.vercel.app'], secondary:null
+  },
+  {
+    icon:'DK', name:'Dert Kavanozu', status:'Live demo', state:'active', area:'social', category:'Anonymous Empathy', added:true,
+    availability:'Vercel production • anonim',
+    summary:'Derdini anonim bırakıp kavanozdan bir başkasının hikâyesini çektiğin empati deneyi.',
+    desc:'Yargısız, isimsiz, insan insana küçük bir dayanışma alanı.',
+    detail:'Kullanıcı önce kendi derdini bırakır, sonra başka birinin hikâyesine destek mesajı yazar. Profesyonel veya acil yardım hizmeti değildir.',
+    primary:['Canlı demoyu aç','https://dert-kavanozu.vercel.app'], secondary:null
+  },
+  {
+    icon:'SK', name:'SketchTrip', status:'Live demo', state:'active', area:'social', category:'Travel Sketchbook', added:true,
+    availability:'Vercel production • canlı',
+    summary:'Gezileri el çizimi havasında bir dijital seyahat defterine dönüştürür.',
+    desc:'Fotoğraf albümü yerine, anıları not ve çizim tadında saklayan seyahat günlüğü.',
+    detail:'Seyahat notlarını ve durakları günlük estetiğinde bir dijital eskiz defterinde toplar.',
+    primary:['Canlı demoyu aç','https://sketchtrip.vercel.app'], secondary:null
+  },
+  {
     icon:'VK', name:'Viennalife NFC Kart', status:'Live demo', state:'active', area:'business', areaLabel:'Business Tools', category:'NFC & Digital Identity',
     availability:'GitHub Pages • canlı demo',
     summary:'Tek dokunuşla rehbere kaydedilen NFC ve QR destekli mobil dijital kartvizit.',
@@ -69,7 +149,7 @@ const products = [
     summary:'Spool ve ISO üretimini zone, sistem, revizyon ve durum bazında sahadan takip eder.',
     desc:'Gemi ve yat projelerinde mekanik imalat ilerlemesini sahadan takip etmeye yönelik mobil araç.',
     detail:'Üretim ilerlemesini sistem, zone, spool ve ISO bazında sahadan telefondan takip etmeyi sağlar.',
-    primary:['Canlı demoyu aç','https://boru-takip.vercel.app'], secondary:null
+    primary:['Canlı demoyu aç','https://spooltrack-coral.vercel.app'], secondary:null
   },
   {
     icon:'PA', name:'P&ID Analyst', status:'Live demo', state:'active', area:'naval', areaLabel:'Naval Engineering', category:'Technical Document Analysis',
@@ -229,102 +309,124 @@ const products = [
   }
 ];
 
-const grid = document.querySelector('#product-grid');
-const modal = document.querySelector('#product-modal');
-const modalContent = document.querySelector('#modal-content');
-const filters = document.querySelector('#filters');
-const statProducts = document.querySelector('#stat-products');
 
-if (statProducts) {
-  statProducts.textContent = `${products.length}`;
+const AREAS = {
+  all:'Tümü', naval:'Gemi Mühendisliği', trading:'Trading', career:'Kariyer', business:'İş Araçları',
+  growth:'Büyüme', social:'Günlük Yaşam', education:'Eğitim', productivity:'Verimlilik', media:'Medya'
+};
+const FEATURED = ['ShipReady','Malzeme Robotu','Strategy Lab','YorumKart'];
+const isLive = p => p.primary && p.primary[1].startsWith('http');
+
+const $ = s => document.querySelector(s);
+const grid = $('#product-grid'), modal = $('#product-modal'), modalContent = $('#modal-content');
+const filters = $('#filters'), search = $('#search'), emptyState = $('#empty');
+let currentFilter = 'all';
+
+function esc(s){return String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const areaLabel = p => AREAS[p.area] || p.areaLabel || '';
+
+function setStats(){
+  const live = products.filter(isLive).length;
+  const areas = new Set(products.map(p=>p.area)).size;
+  const fresh = products.filter(p=>p.added).length;
+  const set = (id,v)=>{const el=document.getElementById(id); if(el) el.textContent=v};
+  set('stat-products', products.length); set('stat-live', live); set('stat-areas', areas); set('stat-new', fresh);
+  set('count-all', products.length);
 }
 
-function linkMarkup(link, className='') {
+function linkMarkup(link, cls=''){
   if (!link) return '';
-  const [label, url] = link;
-  const external = url.startsWith('http');
-  const download = url.endsWith('.zip') ? 'download' : '';
-  return `<a class="${className}" href="${url}" ${external ? 'target="_blank" rel="noreferrer"' : ''} ${download}>${label} ${url.endsWith('.zip') ? '↓' : external ? '↗' : '→'}</a>`;
+  const [label,url] = link, ext = url.startsWith('http'), zip = url.endsWith('.zip');
+  return `<a class="${cls}" href="${esc(url)}" ${ext?'target="_blank" rel="noreferrer"':''} ${zip?'download':''}>${esc(label)} <span aria-hidden="true">${zip?'↓':ext?'↗':'→'}</span></a>`;
 }
 
-function render(filter='all') {
-  const visible = filter === 'all' ? products : products.filter(p => p.area === filter);
-  if (!grid) return;
-  grid.innerHTML = visible.map(p => `
-    <article class="card" data-product="${products.indexOf(p)}" tabindex="0">
-      <div class="card-top"><span class="icon">${p.icon}</span><span class="badge ${p.state}">${p.status}</span></div>
-      <div class="area-label">${p.areaLabel}</div>
-      <div class="card-category">${p.category}</div>
-      <h3>${p.name}</h3>
-      <p class="card-summary">${p.summary}</p>
-      <p class="card-desc">${p.desc}</p>
-      <div class="availability"><span></span>${p.availability}</div>
-      ${p.downloadPending ? '<div class="beta-strip">↓ Beta indirme paketi siteye ekleniyor</div>' : ''}
-      <div class="card-links">
-        ${p.primary ? linkMarkup(p.primary) : '<button class="detail-link" type="button">Detay →</button>'}
-        ${p.secondary ? linkMarkup(p.secondary) : ''}
-        ${p.primary ? '<button class="detail-link" type="button">Detay →</button>' : ''}
-      </div>
-    </article>`).join('');
-}
-
-function openModal(product) {
-  if (!modal || !modalContent) return;
-  modalContent.innerHTML = `
-    <div class="modal-head"><span class="icon big">${product.icon}</span><span class="badge ${product.state}">${product.status}</span></div>
-    <span class="area-label modal-area">${product.areaLabel}</span>
-    <span class="kicker">${product.category}</span>
-    <h2 id="modal-title">${product.name}</h2>
-    <p class="modal-summary">${product.summary}</p>
-    <p class="modal-lead">${product.detail}</p>
-    ${product.downloadPending ? '<div class="beta-notice"><strong>Deneme sürümü</strong><span>İndirilebilir beta paketi hazırlanıyor. Test eden kullanıcılardan geri bildirim toplanacak.</span></div>' : ''}
-    <div class="modal-meta">
-      <div><span>STATUS</span><strong>${product.status}</strong></div>
-      <div><span>ALAN</span><strong>${product.areaLabel}</strong></div>
+function cardMarkup(p){
+  const i = products.indexOf(p);
+  return `<article class="card" data-product="${i}" tabindex="0" aria-label="${esc(p.name)} detayı">
+    <div class="card-top"><span class="icon">${esc(p.icon)}</span>
+      <div class="badges">${p.added?'<span class="badge new">Yeni</span>':''}<span class="badge ${p.state}">${esc(p.status)}</span></div></div>
+    <div class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</div>
+    <h3>${esc(p.name)}</h3>
+    <p class="card-summary">${esc(p.summary)}</p>
+    <div class="card-foot">
+      <span class="availability">${esc(p.availability)}</span>
+      <div class="card-links">${p.primary?linkMarkup(p.primary,'go'):''}<button class="detail-link" type="button">Detay</button></div>
     </div>
-    <div class="modal-actions">
-      ${linkMarkup(product.primary,'btn primary')}
-      ${linkMarkup(product.secondary,'btn secondary')}
-    </div>`;
-  modal.classList.add('open');
-  modal.setAttribute('aria-hidden','false');
-  document.body.classList.add('modal-open');
+  </article>`;
 }
 
-function closeModal() {
-  if (!modal) return;
-  modal.classList.remove('open');
-  modal.setAttribute('aria-hidden','true');
-  document.body.classList.remove('modal-open');
+function render(){
+  if (!grid) return;
+  const q = (search?.value || '').trim().toLocaleLowerCase('tr');
+  const list = products.filter(p => (currentFilter==='all' || p.area===currentFilter) &&
+    (!q || [p.name,p.summary,p.desc,p.category,areaLabel(p)].join(' ').toLocaleLowerCase('tr').includes(q)));
+  grid.innerHTML = list.map(cardMarkup).join('');
+  if (emptyState) emptyState.hidden = list.length > 0;
 }
 
-if (filters) {
-  filters.addEventListener('click', e => {
-    const btn = e.target.closest('.filter');
-    if (!btn) return;
-    document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    render(btn.dataset.filter);
-  });
+function renderFilters(){
+  if (!filters) return;
+  const keys = Object.keys(AREAS).filter(k => k==='all' || products.some(p=>p.area===k));
+  filters.innerHTML = keys.map(k=>{
+    const n = k==='all'?products.length:products.filter(p=>p.area===k).length;
+    return `<button class="filter${k===currentFilter?' active':''}" data-filter="${k}" type="button">${AREAS[k]} <span>${n}</span></button>`;
+  }).join('');
 }
 
-if (grid) {
-  grid.addEventListener('click', e => {
-    if (e.target.closest('a')) return;
-    const card = e.target.closest('.card');
-    if (card) openModal(products[Number(card.dataset.product)]);
-  });
-
-  grid.addEventListener('keydown', e => {
-    if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.card')) {
-      e.preventDefault();
-      const card = e.target.closest('.card');
-      openModal(products[Number(card.dataset.product)]);
-    }
-  });
+function renderNew(){
+  const box = $('#new-grid'); if (!box) return;
+  box.innerHTML = products.filter(p=>p.added).map(p=>`
+    <button class="new-item" type="button" data-product="${products.indexOf(p)}">
+      <span class="icon sm">${esc(p.icon)}</span>
+      <span class="new-copy"><strong>${esc(p.name)}</strong><small>${esc(areaLabel(p))}</small></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </button>`).join('');
 }
 
-document.querySelectorAll('[data-close-modal]').forEach(el => el.addEventListener('click', closeModal));
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+function renderFeatured(){
+  const box = $('#featured-grid'); if (!box) return;
+  box.innerHTML = FEATURED.map(n=>products.find(p=>p.name===n)).filter(Boolean).map((p,i)=>`
+    <a class="feature${i===0?' feature-hero':''}" href="${esc(p.primary[1])}" target="_blank" rel="noreferrer">
+      <div class="feature-top"><span class="icon">${esc(p.icon)}</span><span class="live"><i></i>Canlı</span></div>
+      <div class="feature-copy"><span class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</span>
+        <h3>${esc(p.name)}</h3><p>${esc(p.summary)}</p></div>
+      <span class="feature-link">Canlı demoyu aç <span aria-hidden="true">↗</span></span>
+    </a>`).join('');
+}
 
-render();
+function openModal(p){
+  if (!modal || !modalContent || !p) return;
+  modalContent.innerHTML = `
+    <div class="modal-head"><span class="icon big">${esc(p.icon)}</span>
+      <div class="badges">${p.added?'<span class="badge new">Yeni</span>':''}<span class="badge ${p.state}">${esc(p.status)}</span></div></div>
+    <span class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</span>
+    <h2 id="modal-title">${esc(p.name)}</h2>
+    <p class="modal-summary">${esc(p.summary)}</p>
+    <p class="modal-lead">${esc(p.detail)}</p>
+    ${p.downloadPending?'<div class="beta-notice"><strong>Deneme sürümü</strong><span>İndirilebilir beta paketi hazırlanıyor.</span></div>':''}
+    <div class="modal-meta"><div><span>Durum</span><strong>${esc(p.availability)}</strong></div><div><span>Alan</span><strong>${esc(areaLabel(p))}</strong></div></div>
+    <div class="modal-actions">${linkMarkup(p.primary,'btn primary')}${linkMarkup(p.secondary,'btn ghost')}</div>`;
+  modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.classList.add('modal-open');
+  modal.querySelector('.modal-close')?.focus();
+}
+function closeModal(){ if(!modal) return; modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.classList.remove('modal-open'); }
+
+filters?.addEventListener('click', e=>{
+  const b = e.target.closest('.filter'); if(!b) return;
+  currentFilter = b.dataset.filter; renderFilters(); render();
+});
+search?.addEventListener('input', render);
+document.addEventListener('click', e=>{
+  if (e.target.closest('a')) return;
+  const el = e.target.closest('[data-product]');
+  if (el) openModal(products[Number(el.dataset.product)]);
+});
+grid?.addEventListener('keydown', e=>{
+  const c = e.target.closest('.card');
+  if (c && (e.key==='Enter'||e.key===' ')) { e.preventDefault(); openModal(products[Number(c.dataset.product)]); }
+});
+document.querySelectorAll('[data-close-modal]').forEach(el=>el.addEventListener('click',closeModal));
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
+const yr = document.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
+
+setStats(); renderFeatured(); renderNew(); renderFilters(); render();
