@@ -132,6 +132,7 @@ h1{font-size:clamp(52px,7.4vw,96px);line-height:.95;font-weight:700;margin:22px 
 .card-links{display:flex;gap:16px;align-items:center}
 .card-links a,.detail-link{font:600 13px Inter,sans-serif;text-decoration:none;background:none;border:0;padding:0;color:var(--text);cursor:pointer}
 .card-links a.go{color:var(--accent)}
+.card-links a.go.waitlist{color:var(--amber)}
 .detail-link{color:var(--muted)}
 .card-links a:hover,.detail-link:hover{text-decoration:underline;text-underline-offset:3px}
 .empty{color:var(--muted);text-align:center;padding:40px 0}
@@ -168,6 +169,10 @@ h1{font-size:clamp(52px,7.4vw,96px);line-height:.95;font-weight:700;margin:22px 
 .beta-notice{margin-top:18px;border:1px solid rgba(245,196,107,.25);background:rgba(245,196,107,.06);border-radius:12px;padding:14px;font-size:13px}
 .beta-notice strong,.beta-notice span{display:block}
 .beta-notice strong{color:var(--amber)}
+.waitlist-box{margin-top:18px;border:1px solid rgba(255,122,69,.25);background:rgba(255,122,69,.06);border-radius:12px;padding:14px;font-size:13px}
+.waitlist-box strong,.waitlist-box span{display:block}
+.waitlist-box strong{color:var(--accent);margin-bottom:4px}
+.waitlist-box span{color:var(--muted)}
 .modal-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0}
 .modal-meta>div{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--panel)}
 .modal-meta span{display:block;font-size:11.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}

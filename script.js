@@ -279,6 +279,7 @@ const products = [
     summary:'Bir markanın cevap motorlarında rakiplere karşı ne kadar görünür olduğunu ölçer.',
     desc:'ChatGPT ve benzeri motorlardaki marka görünürlüğünü kıyaslayan analiz sistemi.',
     detail:'Marka ve rakip bazında görünürlük sorguları üreterek raporlar.',
+    waitlist:'Pilota katıl',
     primary:null, secondary:null
   },
   {
@@ -287,6 +288,7 @@ const products = [
     summary:'Marka bulma, mesaj hazırlama ve takip işini tek satış akışında toplar.',
     desc:'Küçük markalar için UGC fırsatı bulma ve takip operasyonunu hızlandırır.',
     detail:'Lead bulma ve kişiselleştirilmiş outreach yönetimini tek akışta toplar.',
+    waitlist:'Pilota katıl',
     primary:null, secondary:null
   },
   {
@@ -295,6 +297,7 @@ const products = [
     summary:'Hangi projeye devam edip hangisini durdurman gerektiğini görünür hale getirir.',
     desc:'Projeleri sıralayan, gerektiğinde STOP / GO kararı veren odak sistemi.',
     detail:'Idea Vault, Score ve STOP/GO akışıyla daha fazla iş bitirmeyi hedefler.',
+    waitlist:'Çıkınca haber ver',
     primary:null, secondary:null
   },
   {
@@ -303,8 +306,9 @@ const products = [
     summary:'Outlook maillerini görev, öncelik ve takip listesine dönüştürür.',
     desc:'Mail trafiğini yapılacak işe çeviren yerel masaüstü yardımcısı.',
     detail:'Mail içeriği yerelde işlenerek konuşma özeti ve görev listesi üretir.',
+    waitlist:'Beta için sıraya gir',
     primary:null,
-    secondary:['Geri bildirim','mailto:hello@trendflowapp.com?subject=MailTask%20Beta%20Geri%20Bildirim'],
+    secondary:null,
     downloadPending:true
   },
   {
@@ -321,6 +325,7 @@ const products = [
     summary:'Gemi ve yat projelerindeki mühendislik hesaplarını küçük araçlara dönüştürür.',
     desc:'Naval engineering hesaplarını hızlandırmak için geliştirilen araç seti.',
     detail:'Tekrar eden mühendislik hesaplarını standartlaştırmak için geliştirilmektedir.',
+    waitlist:'Erken erişim iste',
     primary:null, secondary:null
   },
   {
@@ -329,6 +334,7 @@ const products = [
     summary:'Teknik dosyaları başlık ve antet bilgilerine göre otomatik isimlendirir ve sınıflandırır.',
     desc:'Dağınık teknik dokümanları sınıflandıran yerel dosya düzenleme yardımcısı.',
     detail:'PDF, Excel, DWG dosyalarını antet bilgilerine göre otomatik adlandırır.',
+    waitlist:'Erken erişim iste',
     primary:null, secondary:null
   }
 ];
@@ -399,6 +405,17 @@ function linkMarkup(link, cls=''){
   return `<a class="${cls}" href="${esc(url)}" ${ext?'target="_blank" rel="noreferrer"':''} ${zip?'download':''}>${esc(label)} <span aria-hidden="true">${zip?'↓':ext?'↗':'→'}</span></a>`;
 }
 
+const CONTACT = 'hello@trendflowapp.com';
+function waitlistHref(p){
+  const subject = `Bekleme listesi: ${p.name}`;
+  const body = `Merhaba,\n\n${p.name} kullanıma açıldığında bana haber verir misiniz?\n\nAdım:\nNe için kullanmak istiyorum (isteğe bağlı):\n`;
+  return `mailto:${CONTACT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+function waitlistMarkup(p, cls){
+  if (!p.waitlist || p.primary) return '';
+  return `<a class="${cls}" href="${esc(waitlistHref(p))}">${esc(p.waitlist)} <span aria-hidden="true">✉</span></a>`;
+}
+
 function cardMarkup(p){
   const i = products.indexOf(p);
   return `<article class="card${shotOf(p)?' has-shot':''}" data-product="${i}" tabindex="0" aria-label="${esc(p.name)} detayı">
@@ -410,7 +427,7 @@ function cardMarkup(p){
     <p class="card-summary">${esc(p.summary)}</p>
     <div class="card-foot">
       <span class="availability">${esc(p.availability)}</span>
-      <div class="card-links">${p.primary?linkMarkup(p.primary,'go'):''}<button class="detail-link" type="button">Detay</button></div>
+      <div class="card-links">${p.primary?linkMarkup(p.primary,'go'):waitlistMarkup(p,'go waitlist')}<button class="detail-link" type="button">Detay</button></div>
     </div>
   </article>`;
 }
@@ -467,7 +484,8 @@ function openModal(p){
     ${shotMarkup(p,'modal-shot')}
     ${p.downloadPending?'<div class="beta-notice"><strong>Deneme sürümü</strong><span>İndirilebilir beta paketi hazırlanıyor.</span></div>':''}
     <div class="modal-meta"><div><span>Durum</span><strong>${esc(p.availability)}</strong></div><div><span>Alan</span><strong>${esc(areaLabel(p))}</strong></div></div>
-    <div class="modal-actions">${linkMarkup(p.primary,'btn primary')}${linkMarkup(p.secondary,'btn ghost')}</div>`;
+    ${p.waitlist && !p.primary?`<div class="waitlist-box"><strong>Henüz herkese açık değil</strong><span>Açıldığında ilk sen haberdar ol. Butona basınca hazır bir e-posta açılır, göndermen yeterli.</span></div>`:''}
+    <div class="modal-actions">${linkMarkup(p.primary,'btn primary')}${waitlistMarkup(p,'btn primary')}${linkMarkup(p.secondary,'btn ghost')}</div>`;
   modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.classList.add('modal-open');
   modal.querySelector('.modal-close')?.focus();
 }
