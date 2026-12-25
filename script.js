@@ -74,9 +74,9 @@ const products = [
   {
     icon:'SK', name:'SketchTrip', status:'Live demo', state:'active', area:'social', category:'Travel Sketchbook', added:true,
     availability:'Vercel production • canlı',
-    summary:'Gezileri el çizimi havasında bir dijital seyahat defterine dönüştürür.',
-    desc:'Fotoğraf albümü yerine, anıları not ve çizim tadında saklayan seyahat günlüğü.',
-    detail:'Seyahat notlarını ve durakları günlük estetiğinde bir dijital eskiz defterinde toplar.',
+    summary:'Gezi fotoğraflarını akrilik, suluboya ya da karakalem tarzında bir seyahat defterine dönüştürür.',
+    desc:'Fotoğraflardan gezi albümü kurar, her sayfaya sanat tarzı ve not ekletir, albümü PDF olarak indirtir.',
+    detail:'Galeriden toplu seçilen fotoğraflarla gezi albümü oluşturur. Her sayfaya beş tarzdan biri uygulanır (akrilik, Ege suluboya, karakalem, retro polaroid, pastel guaj) ve kaydırıcıyla orijinal fotoğrafla karşılaştırılır. Sayfalara başlık ve not eklenir, albüm defter görünümünde PDF olarak yazdırılır. Demoda albümler kaydedilmez, sayfa yenilenince sıfırlanır.',
     primary:['Canlı demoyu aç','https://sketchtrip.vercel.app'], secondary:null
   },
   {
