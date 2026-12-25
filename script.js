@@ -80,6 +80,30 @@ const products = [
     primary:['Canlı demoyu aç','https://sketchtrip.vercel.app'], secondary:null
   },
   {
+    icon:'KM', name:'KM Takip', status:'Live internal', state:'active', area:'productivity', category:'Vehicle Mileage Tracking', added:true,
+    availability:'Vercel production • iç kullanım',
+    summary:'Ortak kullanılan şirket aracında yolculuk, teslim ve yakıt alımlarını kaydedip km dağılımını hesaplar.',
+    desc:'Günlük iş payı ile kişisel kilometreyi ayıran, yakıt karşılığını gösteren takip aracı.',
+    detail:'Yolculuk ve araç teslimlerini kaydeder, litre bazında yakıt alımlarını tutar; toplam mesafe, günlük iş payı ve kişisel km özetini çıkarır.',
+    primary:['Canlı demoyu aç','https://km-takip.vercel.app'], secondary:null
+  },
+  {
+    icon:'LD', name:'Legal Doc Generator', status:'Bakımda', state:'building', area:'business', category:'Legal Document Drafting', added:true,
+    availability:'Yayın linki şu an kapalı • yeniden yayına alınacak',
+    summary:'Alacaklı ve borçlu bilgilerinden hukuki belge taslağı oluşturur.',
+    desc:'Tekrar eden hukuki yazışmaları şablondan hızlıca hazırlamaya yönelik belge üretici.',
+    detail:'Alacaklı ve borçlu bilgilerini alıp belge taslağını otomatik doldurur. Canlı link yeniden açılana kadar demo kapalıdır.',
+    primary:null, secondary:null
+  },
+  {
+    icon:'SS', name:'Smart Stylist', status:'Bakımda', state:'building', area:'social', category:'AI Style Assistant', added:true,
+    availability:'Yayın linki şu an kapalı • yeniden yayına alınacak',
+    summary:'Kıyafet ve kombin seçiminde öneri veren stil asistanı.',
+    desc:'Gardıroptaki parçalardan kombin fikri üretmeye yönelik kişisel stil aracı.',
+    detail:'Kombin ve stil önerisi sunan asistan. Canlı link yeniden açılana kadar demo kapalıdır.',
+    primary:null, secondary:null
+  },
+  {
     icon:'VK', name:'Viennalife NFC Kart', status:'Live demo', state:'active', area:'business', areaLabel:'Business Tools', category:'NFC & Digital Identity',
     availability:'GitHub Pages • canlı demo',
     summary:'Tek dokunuşla rehbere kaydedilen NFC ve QR destekli mobil dijital kartvizit.',
