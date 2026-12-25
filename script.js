@@ -88,20 +88,20 @@ const products = [
     primary:['Canlı demoyu aç','https://km-takip.vercel.app'], secondary:null
   },
   {
-    icon:'LD', name:'Legal Doc Generator', status:'Bakımda', state:'building', area:'business', category:'Hukuki Belge Taslağı', added:true,
-    availability:'Yayın linki şu an kapalı • yeniden yayına alınacak',
-    summary:'Alacaklı ve borçlu bilgilerinden hukuki belge taslağı oluşturur.',
+    icon:'LD', name:'Legal Doc Generator', status:'Canlı demo', state:'active', area:'business', category:'Hukuki Belge Taslağı', added:true,
+    availability:'Vercel’de yayında',
+    summary:'Tahliye taahhütnamesi, kira sözleşmesi ve dilekçe gibi hukuki belgelerin taslağını formdan oluşturur.',
     desc:'Tekrar eden hukuki yazışmaları şablondan hızlıca hazırlamaya yönelik belge üretici.',
-    detail:'Alacaklı ve borçlu bilgilerini alıp belge taslağını otomatik doldurur. Canlı link yeniden açılana kadar demo kapalıdır.',
-    primary:null, secondary:null
+    detail:'Altı kategoride belge şablonu sunar; formu doldururken belgenin A4 önizlemesi canlı güncellenir ve yazdırılabilir.',
+    primary:['Canlı demoyu aç','https://legal-doc-generator-gamma.vercel.app'], secondary:null
   },
   {
-    icon:'SS', name:'Smart Stylist', status:'Bakımda', state:'building', area:'social', category:'Yapay Zekâ Stil Asistanı', added:true,
-    availability:'Yayın linki şu an kapalı • yeniden yayına alınacak',
-    summary:'Kıyafet ve kombin seçiminde öneri veren stil asistanı.',
-    desc:'Gardıroptaki parçalardan kombin fikri üretmeye yönelik kişisel stil aracı.',
-    detail:'Kombin ve stil önerisi sunan asistan. Canlı link yeniden açılana kadar demo kapalıdır.',
-    primary:null, secondary:null
+    icon:'SS', name:'Smart Stylist', status:'Canlı demo', state:'active', area:'social', category:'Yapay Zekâ Stil Asistanı', added:true,
+    availability:'Vercel’de yayında',
+    summary:'Boydan fotoğrafı inceleyip stil önerisi veren ve şık bir kombin görseli üreten asistan.',
+    desc:'Kıyafet ve kombin seçiminde yapay zekâ destekli kişisel stil aracı.',
+    detail:'Yüklenen fotoğrafı Gemini ile değerlendirir, Türkçe stil tavsiyesi yazar ve smart-casual tarzda bir kombin görseli oluşturur.',
+    primary:['Canlı demoyu aç','https://smart-stylist-eta.vercel.app'], secondary:null
   },
   {
     icon:'VK', name:'Viennalife NFC Kart', status:'Canlı demo', state:'active', area:'business', category:'NFC Dijital Kartvizit',
