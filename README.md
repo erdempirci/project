@@ -1,1 +1,51 @@
-Project Factory portfolio site. Catalog is synchronized from the verified Vercel project list and maintained with solution-first product descriptions.
+<div align="center">
+
+# Project Factory
+
+**Independent product lab: a catalogue of working products, live demos and prototypes** · Bağımsız ürün laboratuvarı: çalışan ürünlerin, canlı demoların ve prototiplerin kataloğu
+
+[Live / Canlı](https://factory.trendflowapp.com) · [English](#english) · [Türkçe](#türkçe)
+
+</div>
+
+---
+
+## English
+
+### About
+Project Factory is the showcase site for the products built in this lab. Each product came from a real problem and can either be tried now or is on the way. The motto: "Not a pitch. A working product."
+
+### What's on the site
+- **Highlights and newly added products**, with a short description and a live link for each.
+- **Live now:** products you can open and try right away.
+- **Product library** grouped by area: marine engineering, trading, career, business tools, growth, daily life, education, productivity.
+- Product preview images in `previews/` and downloadable files in `downloads/`.
+
+### Tech stack
+Static site: `index.html`, `style.css`, `script.js`, deployed on Vercel (`vercel.json` with clean URLs). No build step.
+
+### Run locally
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+---
+
+## Türkçe
+
+### Hakkında
+Project Factory, bu laboratuvarda yapılan ürünlerin vitrin sitesidir. Her ürün gerçek bir problemden doğdu; her biri ya hemen denenebilir ya da yolda. Sloganı: "Sunum değil, çalışan ürün."
+
+### Sitede neler var
+- **Öne çıkanlar ve yeni eklenenler:** her ürün için kısa açıklama ve canlı link.
+- **Şu an canlı:** hemen açıp deneyebileceğiniz ürünler.
+- **Ürün kütüphanesi**, alanlara göre: gemi mühendisliği, trading, kariyer, iş araçları, büyüme, günlük yaşam, eğitim, verimlilik.
+- Ürün önizleme görselleri `previews/`, indirilebilir dosyalar `downloads/` klasöründe.
+
+### Teknoloji
+Statik site: `index.html`, `style.css`, `script.js`; Vercel'de yayında (`vercel.json`, temiz URL'ler). Derleme adımı yok.
+
+### Yerelde çalıştırma
+```bash
+python3 -m http.server 8000   # ardından http://localhost:8000
+```
