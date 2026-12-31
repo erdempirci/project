@@ -1,5 +1,38 @@
 const products = [
   {
+    icon:'RA', name:'Resim Atölyesi', status:'Canlı beta', state:'pilot', area:'education', category:'Çocuklar İçin Çizim', added:true,
+    availability:'Vercel’de yayında • 5-6 yaş • resimler cihazda kalır',
+    summary:'5-6 yaş için sesli çizim atölyesi: çizgi ısınmaları, adım adım resimler ve hayal gücü bilmeceleri.',
+    desc:'Çocuğun izleyerek değil çizerek ilerlediği resim uygulaması.',
+    detail:'Isınma yolları, adım adım çizimler, bilmeceli Sihirli Sandık, yarım resim tamamlama ve serbest çizim bölümleri var. Resimler yalnız cihazdaki galeride saklanır. Ev denemesi bekleyen ilk sürümdür.',
+    primary:['Canlı betayı aç','https://urun-studyosu-ochre.vercel.app/resim-atolyesi/'], secondary:null
+  },
+  {
+    icon:'Bİ', name:'Bip’le İngilizce', status:'Geliştiriliyor', state:'building', area:'education', category:'Çocuklar İçin İngilizce', added:true,
+    availability:'Geliştirme aşamasında • herkese açık sürüm henüz yok',
+    summary:'5-6 yaş için sesli İngilizce oyunu. Çocuk okumadan, robot Bip’i dinleyip dokunarak öğrenir.',
+    desc:'Okuma bilmeyen çocuk için kısa oturumlu İngilizce oyunu.',
+    detail:'Oyun dinleme ve dokunmayla ilerler, bir oturum 10 dakika sürer. İlerleme yalnız cihazda saklanır, kişisel bilgi istenmez.',
+    waitlist:'Çıkınca haber ver',
+    primary:null, secondary:null
+  },
+  {
+    icon:'KB', name:'Kayıp Bavul', status:'Canlı beta', state:'pilot', area:'social', category:'Çiftler İçin Bulmaca', added:true,
+    availability:'Vercel’de yayında • iki telefonla oynanır',
+    summary:'İki kişinin iki ayrı telefondan ipuçlarını birbirine anlatarak çözdüğü bulmaca oyunu.',
+    desc:'Ürün Stüdyosu’nun çiftler için hazırladığı ikinci ürün.',
+    detail:'Her oyuncu kendi telefonunda farklı ipuçları görür. Bavulun sırrı ancak iki taraf gördüğünü anlatınca çözülür. Şu an deneme aşamasındadır.',
+    primary:['Canlı betayı aç','https://urun-studyosu-ochre.vercel.app/kayip-bavul/'], secondary:null
+  },
+  {
+    icon:'ÖT', name:'Ödeme Takip', status:'Canlı beta', state:'pilot', area:'productivity', category:'Aylık Ödeme Takibi', added:true,
+    availability:'Vercel’de yayında • veriler cihazda kalır',
+    summary:'Aylık sabit ödemeleri ve kart harcamalarını tek ekranda takip eder.',
+    desc:'Ay içinde neyin ödendiğini, neyin kaldığını gösteren kişisel takip aracı.',
+    detail:'Ödemeler yalnız kullanılan cihazda saklanır, kart ekstresi tarayıcının içinde okunur. İlk sürümdür.',
+    primary:['Canlı betayı aç','https://odeme-takip-ebon.vercel.app'], secondary:null
+  },
+  {
     icon:'TH', name:'Tepe Hanı’nın Misafirleri', status:'Canlı beta', state:'pilot', area:'education', category:'Çocuk Hikâye Oyunu', added:true,
     availability:'Vercel’de yayında • tablet + telefon',
     summary:'Çocuğun tablette anlattığı misafiri, ebeveynin telefonda resimli kitapta bulduğu iki cihazlı hikâye oyunu.',
@@ -36,15 +69,15 @@ const products = [
     availability:'Vercel’de yayında • veriler tarayıcıda kalır',
     summary:'Prop firma challenge’larında her işlemin dolar riskini Masaniello mantığıyla hesaplar.',
     desc:'Seans ve hesap limitlerini aşmadan risk boyutlandırması yapan hesaplayıcı.',
-    detail:'Masaniello tabanlı seans risk makinesi; seans/hesap limitlerini izler ve küçük bir altın pozisyonuyla hedge senaryosu modeller. Yatırım tavsiyesi değildir.',
+    detail:'Masaniello tabanlı seans risk makinesi; seans ve hesap limitlerini izler. Yatırım tavsiyesi değildir.',
     primary:['Canlı demoyu aç','https://propmatch-zeta.vercel.app'], secondary:null
   },
   {
-    icon:'HP', name:'Hedge Prop Takip', status:'Canlı demo', state:'active', area:'trading', category:'Prop Hesap Takibi', added:true,
+    icon:'HP', name:'Prop Hesap Takip', status:'Canlı demo', state:'active', area:'trading', category:'Hesap ve Limit Takibi', added:true,
     availability:'Vercel’de yayında • demo modu',
-    summary:'Farklı firmalardaki eşleşmiş prop hesaplarının bakiye, maksimum kayıp ve günlük kâr/zarar durumunu tek ekranda izler.',
-    desc:'Hedge eşleşmelerinde güvenli lot önerisi veren hesap takip paneli.',
-    detail:'Hesap bakiyesi, maksimum kayıp, günlük kâr/zarar ve açık pozisyonları takip eder; eşleşmiş hesaplar için güvenli işlem büyüklüğü önerir.',
+    summary:'Prop hesaplarının bakiye, maksimum kayıp ve günlük kâr/zarar durumunu tek ekranda izler.',
+    desc:'Hesap limitlerini ve kalan kayıp payını gösteren takip paneli.',
+    detail:'Her hesabın bakiyesini, maksimum kaybını, günlük kâr/zararını ve kalan limitini takip eder. Veriler tarayıcıda kalır, Excel yedeği alınabilir.',
     primary:['Canlı demoyu aç','https://hedge-takip.vercel.app'], secondary:null
   },
   {
@@ -108,7 +141,7 @@ const products = [
     availability:'GitHub Pages • canlı demo',
     summary:'Tek dokunuşla rehbere kaydedilen NFC ve QR destekli mobil dijital kartvizit.',
     desc:'Fiziksel kartvizit ihtiyacını ortadan kaldıran, hızlı vCard indirme ve iletişim özellikli NFC kart çözümü.',
-    detail:'Erdem Pirci adına uyarlanan; telefon numarası (0552 832 62 13), tek dokunuşla rehbere vCard kaydı, WhatsApp ve doğrudan arama butonları içeren mobil uyumlu NFC dijital kartvizit.',
+    detail:'Tek dokunuşla rehbere vCard kaydı, WhatsApp ve doğrudan arama butonları içeren mobil uyumlu NFC dijital kartvizit.',
     primary:['Canlı demoyu aç','https://erdempirci.github.io/viennalife-kart/'], secondary:null
   },
   {
@@ -341,18 +374,36 @@ const products = [
 
 
 const AREAS = {
-  all:'Tümü', naval:'Gemi Mühendisliği', trading:'Trading', career:'Kariyer', business:'İş Araçları',
+  all:'Tümü', yeni:'Yeni eklenenler', naval:'Gemi Mühendisliği', trading:'Trading', career:'Kariyer', business:'İş Araçları',
   growth:'Büyüme', social:'Günlük Yaşam', education:'Eğitim', productivity:'Verimlilik', media:'Medya'
 };
-const FEATURED = ['ShipReady','Malzeme Robotu','Strategy Lab','YorumKart'];
+
+// Üretim hattı: şu an üzerinde çalışılan projeler. Durum değişince yalnız "asama" değerini değiştir.
+// 0 Geliştirme, 1 Test, 2 Yayın hazırlığı, 3 Canlı. Kaynak: Proje takip çizelgesi, 30 Aralık 2026.
+const ASAMA = ['Geliştirme','Test','Yayın hazırlığı','Canlı'];
+const HAT = [
+  {ad:'YorumKart', urun:'YorumKart', asama:2, is:'İşletmeler için Google yorumu toplama'},
+  {ad:'Malzeme Robotu', urun:'Malzeme Robotu', asama:1, is:'Gemi borulaması için malzeme listesi'},
+  {ad:'Emlak Radarı', urun:'Emlak Radarı', asama:3, is:'İcra ve banka ilanlarında fırsat taraması'},
+  {ad:'SpoolTrack', urun:'SpoolTrack', asama:0, is:'Tersanede spool ve ISO takibi'},
+  {ad:'Ürün Stüdyosu', urun:'Tepe Hanı’nın Misafirleri', asama:0, is:'Aile ve çiftler için hikâye oyunları'},
+  {ad:'Resim Atölyesi', urun:'Resim Atölyesi', asama:1, is:'5-6 yaş için sesli çizim atölyesi'},
+  {ad:'Bip’le İngilizce', urun:'Bip’le İngilizce', asama:0, is:'5-6 yaş için sesli İngilizce oyunu'},
+  {ad:'Ödeme Takip', urun:'Ödeme Takip', asama:3, is:'Aylık sabit ödemeler ve kart harcamaları'},
+  {ad:'Strategy Lab', urun:'Strategy Lab', asama:3, is:'Trading stratejisi araştırma ve backtest'}
+];
+const BANT = ['Resim Atölyesi','Bip’le İngilizce','Kayıp Bavul','Malzeme Robotu','YorumKart','Emlak Radarı','Tepe Hanı’nın Misafirleri','SpoolTrack','Strategy Lab','ShipReady','SketchTrip','MarineFlow'];
+
 // Ürün sayfalarından alınan küçük önizleme görselleri (previews/*.webp, 640x400)
 const SHOTS = {
+  'Resim Atölyesi':'resim-atolyesi',
+  'Bip’le İngilizce':'bip',
+  'Kayıp Bavul':'kayip-bavul',
   'Tepe Hanı’nın Misafirleri':'tepe-hani',
   'Emlak Radarı':'emlak-radar',
   'Malzeme Robotu':'malzeme-robotu',
   'Strategy Lab':'strategy-lab',
   'PropMatch':'propmatch',
-  'Hedge Prop Takip':'hedge-takip',
   'YorumKart':'yorumkart',
   'AppRadar':'app-radar',
   'Dert Kavanozu':'dert-kavanozu',
@@ -375,13 +426,8 @@ const SHOTS = {
   'Review Analyzer':'review-analyzer',
   'TrendFlow':'trendflow'
 };
-const shotOf = p => SHOTS[p.name] ? `/previews/${SHOTS[p.name]}.webp` : '';
-function shotMarkup(p, cls='card-shot'){
-  const src = shotOf(p); if (!src) return '';
-  return `<div class="${cls}"><img src="${src}" alt="${esc(p.name)} ekran görüntüsü" width="640" height="400" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div>`;
-}
+const shotOf = p => SHOTS[p.name] ? `./previews/${SHOTS[p.name]}.webp` : '';
 const isLive = p => p.primary && p.primary[1].startsWith('http');
-
 const $ = s => document.querySelector(s);
 const grid = $('#product-grid'), modal = $('#product-modal'), modalContent = $('#modal-content');
 const filters = $('#filters'), search = $('#search'), emptyState = $('#empty');
@@ -389,20 +435,18 @@ let currentFilter = 'all';
 
 function esc(s){return String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const areaLabel = p => AREAS[p.area] || '';
-
-function setStats(){
-  const live = products.filter(isLive).length;
-  const areas = new Set(products.map(p=>p.area)).size;
-  const fresh = products.filter(p=>p.added).length;
-  const set = (id,v)=>{const el=document.getElementById(id); if(el) el.textContent=v};
-  set('stat-products', products.length); set('stat-live', live); set('stat-areas', areas); set('stat-new', fresh);
-  set('count-all', products.length);
+const byName = n => products.find(p => p.name === n);
+const inFilter = (p,k) => k==='all' || (k==='yeni' ? !!p.added : p.area===k);
+// Görseli olmayan ürünlerde kısaltma plakası gösterilir
+function shotMarkup(p, lazy=true){
+  const src = shotOf(p), plate = `<span class="plate" aria-hidden="true">${esc(p.icon)}</span>`;
+  return `<div class="shot">${plate}${src?`<img src="${src}" alt="" width="640" height="400" ${lazy?'loading="lazy"':''} decoding="async" onerror="this.remove()">`:''}</div>`;
 }
 
 function linkMarkup(link, cls='', p=null){
   if (!link) return '';
   const [label,url] = link, ext = url.startsWith('http'), zip = url.endsWith('.zip');
-  return `<a class="${cls}" href="${esc(url)}" ${ext?'target="_blank" rel="noreferrer"':''} ${zip?'download':''}${trackAttr(p)}>${esc(label)} <span aria-hidden="true">${zip?'↓':ext?'↗':'→'}</span></a>`;
+  return `<a class="${cls}" href="${esc(url)}" ${ext?'target="_blank" rel="noreferrer"':''} ${zip?'download':''}${trackAttr(p)}>${esc(label)}</a>`;
 }
 
 // Ziyaret ölçümü (Vercel Web Analytics). Hobby planında özel olay yok, bu yüzden
@@ -427,102 +471,85 @@ function waitlistHref(p){
 }
 function waitlistMarkup(p, cls){
   if (!p.waitlist || p.primary) return '';
-  return `<a class="${cls}" href="${esc(waitlistHref(p))}"${trackAttr(p)}>${esc(p.waitlist)} <span aria-hidden="true">✉</span></a>`;
+  return `<a class="${cls}" href="${esc(waitlistHref(p))}"${trackAttr(p)}>${esc(p.waitlist)}</a>`;
 }
 
 function cardMarkup(p){
-  const i = products.indexOf(p);
-  return `<article class="card${shotOf(p)?' has-shot':''}" data-product="${i}" tabindex="0" aria-label="${esc(p.name)} detayı">
+  return `<article class="card">
     ${shotMarkup(p)}
-    <div class="card-top"><span class="icon">${esc(p.icon)}</span>
-      <div class="badges">${p.added?'<span class="badge new">Yeni</span>':''}<span class="badge ${p.state}">${esc(p.status)}</span></div></div>
-    <div class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</div>
-    <h3>${esc(p.name)}</h3>
-    <p class="card-summary">${esc(p.summary)}</p>
-    <div class="card-foot">
-      <span class="availability">${esc(p.availability)}</span>
-      <div class="card-links">${p.primary?linkMarkup(p.primary,'go',p):waitlistMarkup(p,'go waitlist')}<button class="detail-link" type="button">Detay</button></div>
+    <div class="card-body">
+      <h3><button type="button" class="open" data-product="${products.indexOf(p)}">${esc(p.name)}</button></h3>
+      <p>${esc(p.summary)}</p>
+      <div class="card-foot"><span class="badge ${esc(p.state)}">${esc(p.status)}</span>${p.primary?linkMarkup(p.primary,'go',p):waitlistMarkup(p,'go')}</div>
     </div>
   </article>`;
 }
 
 function render(){
-  if (!grid) return;
-  const q = (search?.value || '').trim().toLocaleLowerCase('tr');
-  const list = products.filter(p => (currentFilter==='all' || p.area===currentFilter) &&
+  const q = search.value.trim().toLocaleLowerCase('tr');
+  const list = products.filter(p => inFilter(p,currentFilter) &&
     (!q || [p.name,p.summary,p.desc,p.category,areaLabel(p)].join(' ').toLocaleLowerCase('tr').includes(q)));
   grid.innerHTML = list.map(cardMarkup).join('');
-  if (emptyState) emptyState.hidden = list.length > 0;
+  emptyState.hidden = list.length > 0;
+  $('#count').textContent = `${list.length} ürün gösteriliyor`;
 }
 
 function renderFilters(){
-  if (!filters) return;
-  const keys = Object.keys(AREAS).filter(k => k==='all' || products.some(p=>p.area===k));
-  filters.innerHTML = keys.map(k=>{
-    const n = k==='all'?products.length:products.filter(p=>p.area===k).length;
-    return `<button class="filter${k===currentFilter?' active':''}" data-filter="${k}" type="button">${AREAS[k]} <span>${n}</span></button>`;
+  const keys = Object.keys(AREAS).filter(k => products.some(p=>inFilter(p,k)));
+  filters.innerHTML = keys.map(k=>`<button class="filter" data-filter="${k}" type="button" aria-pressed="${k===currentFilter}">${AREAS[k]} <span>${products.filter(p=>inFilter(p,k)).length}</span></button>`).join('');
+}
+
+function renderBelt(){
+  const box = (p,copy) => `<button type="button" class="box" data-product="${products.indexOf(p)}"${copy?' tabindex="-1" aria-hidden="true"':''}>${shotMarkup(p,false)}<b>${esc(p.name)}</b></button>`;
+  const list = BANT.map(byName).filter(Boolean);
+  $('#belt').innerHTML = list.map(p=>box(p,false)).join('') + list.map(p=>box(p,true)).join('');
+}
+
+function renderLine(){
+  $('#line').innerHTML = HAT.map(h=>{
+    const p = byName(h.urun);
+    return `<li class="job">
+      <div class="job-name"><button type="button" class="open" data-product="${products.indexOf(p)}">${esc(h.ad)}</button><span>${esc(h.is)}</span></div>
+      <ol class="track" aria-label="Aşama: ${ASAMA[h.asama]}">${ASAMA.map((a,i)=>`<li class="${i<h.asama?'done':i===h.asama?'now':''}"${i===h.asama?' aria-current="step"':''}><span>${a}</span></li>`).join('')}</ol>
+    </li>`;
   }).join('');
 }
 
-function renderNew(){
-  const box = $('#new-grid'); if (!box) return;
-  box.innerHTML = products.filter(p=>p.added).map(p=>`
-    <button class="new-item" type="button" data-product="${products.indexOf(p)}">
-      <span class="icon sm">${esc(p.icon)}</span>
-      <span class="new-copy"><strong>${esc(p.name)}</strong><small>${esc(areaLabel(p))}</small></span>
-      <span class="arrow" aria-hidden="true">→</span>
-    </button>`).join('');
-}
-
-function renderFeatured(){
-  const box = $('#featured-grid'); if (!box) return;
-  box.innerHTML = FEATURED.map(n=>products.find(p=>p.name===n)).filter(Boolean).map((p,i)=>`
-    <a class="feature${i===0?' feature-hero':''}" href="${esc(p.primary[1])}" target="_blank" rel="noreferrer"${trackAttr(p)}>
-      ${shotMarkup(p,'feature-shot')}
-      <div class="feature-top"><span class="icon">${esc(p.icon)}</span><span class="live"><i></i>Canlı</span></div>
-      <div class="feature-copy"><span class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</span>
-        <h3>${esc(p.name)}</h3><p>${esc(p.summary)}</p></div>
-      <span class="feature-link">Canlı demoyu aç <span aria-hidden="true">↗</span></span>
-    </a>`).join('');
-}
-
 function openModal(p){
-  if (!modal || !modalContent || !p) return;
-  modalContent.innerHTML = `
-    <div class="modal-head"><span class="icon big">${esc(p.icon)}</span>
-      <div class="badges">${p.added?'<span class="badge new">Yeni</span>':''}<span class="badge ${p.state}">${esc(p.status)}</span></div></div>
-    <span class="card-meta">${esc(areaLabel(p))} · ${esc(p.category)}</span>
-    <h2 id="modal-title">${esc(p.name)}</h2>
-    <p class="modal-summary">${esc(p.summary)}</p>
-    <p class="modal-lead">${esc(p.detail)}</p>
-    ${shotMarkup(p,'modal-shot')}
-    ${p.downloadPending?'<div class="beta-notice"><strong>Deneme sürümü</strong><span>İndirilebilir beta paketi hazırlanıyor.</span></div>':''}
-    <div class="modal-meta"><div><span>Durum</span><strong>${esc(p.availability)}</strong></div><div><span>Alan</span><strong>${esc(areaLabel(p))}</strong></div></div>
-    ${p.waitlist && !p.primary?`<div class="waitlist-box"><strong>Henüz herkese açık değil</strong><span>Açıldığında ilk sen haberdar ol. Butona basınca hazır bir e-posta açılır, göndermen yeterli.</span></div>`:''}
-    <div class="modal-actions">${linkMarkup(p.primary,'btn primary',p)}${waitlistMarkup(p,'btn primary')}${linkMarkup(p.secondary,'btn ghost',p)}</div>`;
-  modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.classList.add('modal-open');
+  if (!p) return;
+  modalContent.innerHTML = `${shotMarkup(p,false)}
+    <div class="modal-body">
+      <p class="modal-cat">${esc(areaLabel(p))}, ${esc(p.category)}</p>
+      <h2 id="modal-title">${esc(p.name)}</h2>
+      <p class="modal-lead">${esc(p.detail)}</p>
+      <p class="modal-state"><span class="badge ${esc(p.state)}">${esc(p.status)}</span> ${esc(p.availability)}</p>
+      ${p.downloadPending?'<p class="note">İndirilebilir beta paketi hazırlanıyor.</p>':''}
+      ${p.waitlist && !p.primary?'<p class="note">Henüz herkese açık değil. Butona basınca hazır bir e-posta açılır, göndermen yeterli.</p>':''}
+      <div class="actions">${linkMarkup(p.primary,'btn dark',p)}${waitlistMarkup(p,'btn dark')}${linkMarkup(p.secondary,'btn line',p)}</div>
+    </div>`;
+  modal.showModal(); document.body.classList.add('modal-open');
   olc('detay', p);
-  modal.querySelector('.modal-close')?.focus();
 }
-function closeModal(){ if(!modal) return; modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.classList.remove('modal-open'); }
+modal.addEventListener('close', ()=>document.body.classList.remove('modal-open'));
+modal.addEventListener('click', e=>{ if (e.target===modal || e.target.closest('[data-close-modal]')) modal.close(); });
 
-filters?.addEventListener('click', e=>{
+filters.addEventListener('click', e=>{
   const b = e.target.closest('.filter'); if(!b) return;
   currentFilter = b.dataset.filter; renderFilters(); render();
+  filters.querySelector(`[data-filter="${currentFilter}"]`).focus();
 });
-search?.addEventListener('input', render);
+search.addEventListener('input', render);
 document.addEventListener('click', e=>{
   const a = e.target.closest('a');
   if (a) { if (a.dataset.urun) olc('tiklama', a.dataset.urun); return; }
   const el = e.target.closest('[data-product]');
   if (el) openModal(products[Number(el.dataset.product)]);
 });
-grid?.addEventListener('keydown', e=>{
-  const c = e.target.closest('.card');
-  if (c && (e.key==='Enter'||e.key===' ')) { e.preventDefault(); openModal(products[Number(c.dataset.product)]); }
+$('#belt-toggle').addEventListener('click', e=>{
+  const dur = $('#belt').classList.toggle('dur');
+  e.currentTarget.setAttribute('aria-pressed', dur); e.currentTarget.textContent = dur ? 'Bandı çalıştır' : 'Bandı durdur';
 });
-document.querySelectorAll('[data-close-modal]').forEach(el=>el.addEventListener('click',closeModal));
-document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
-const yr = document.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
-
-setStats(); renderFeatured(); renderNew(); renderFilters(); render();
+$('#stat-products').textContent = products.length;
+$('#stat-live').textContent = products.filter(isLive).length;
+$('#year').textContent = new Date().getFullYear();
+renderBelt(); renderLine(); renderFilters(); render();

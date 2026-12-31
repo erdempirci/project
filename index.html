@@ -3,15 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Factory: Sunum değil, çalışan ürün.</title>
   <meta name="description" content="Project Factory: gerçek problemlere küçük ama çalışan dijital ürünler. Gemi mühendisliğinden trading'e, iş araçlarından günlük yaşama canlı demolar." />
-  <meta name="theme-color" content="#0a0d12" />
-  <meta property="og:title" content="Project Factory — Sunum değil, çalışan ürün." />
+  <meta name="theme-color" content="#ffd400" />
+  <meta property="og:title" content="Project Factory: Sunum değil, çalışan ürün." />
   <meta property="og:description" content="Gerçek problemlere çalışan dijital ürünler. Canlı demoları aç, beta ürünleri dene." />
   <meta property="og:type" content="website" />
-  <title>Project Factory — Sunum değil, çalışan ürün.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="./fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css" />
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -19,121 +17,95 @@
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  <div class="grid-bg" aria-hidden="true"></div>
-
-  <header class="nav-wrap">
-    <div class="nav shell">
-      <a class="brand" href="#top" aria-label="Project Factory ana sayfa"><span class="brand-mark">PF</span><span>Project Factory</span></a>
+  <a class="skip" href="#products">Ürünlere geç</a>
+  <header class="nav">
+    <div class="shell">
+      <a class="brand" href="#top"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M2 30V12l10 7v-7l10 7v-7l10 7V2h6v28Z" fill="currentColor"/></svg>Project Factory</a>
       <nav aria-label="Ana menü">
-        <a href="#new">Yeni</a>
-        <a href="#featured">Öne çıkanlar</a>
+        <a href="#line-section">Üretim hattı</a>
         <a href="#products">Ürünler</a>
         <a href="#lab">Nasıl çalışır?</a>
+        <a href="#about">İletişim</a>
       </nav>
-      <a class="nav-cta" href="#products">Kataloğu aç <span aria-hidden="true">↘</span></a>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero shell">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> Bağımsız ürün laboratuvarı</div>
-        <h1>Sunum değil.<br><em>Çalışan ürün.</em></h1>
-        <p class="hero-lead">Gerçek ve tekrarlayan problemleri seçiyoruz, küçük ama çalışan bir ürüne dönüştürüyoruz ve doğrudan kullanıcının önüne koyuyoruz. Tersaneden trading masasına, küçük işletmeden çocuk odasına.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#products">Ürünleri keşfet <span aria-hidden="true">→</span></a>
-          <a class="btn ghost" href="#new">Bu ay eklenenler</a>
+    <section class="hero">
+      <div class="shell hero-copy">
+        <h1>Sunum değil.<br>Çalışan ürün.</h1>
+        <div>
+          <p>Gerçek ve tekrarlayan problemleri küçük ama çalışan ürünlere dönüştürüyoruz. Tersaneden trading masasına, küçük işletmeden çocuk odasına.</p>
+          <div class="actions"><a class="btn dark" href="#products">Ürünleri keşfet</a><a class="btn line" href="#line-section">Şu an ne üretiliyor?</a></div>
         </div>
       </div>
+      <div class="plant">
+        <svg class="mill" viewBox="0 0 320 300" aria-hidden="true">
+          <g fill="#fff"><circle class="puff" cx="258" cy="22" r="13"/><circle class="puff p2" cx="276" cy="8" r="17"/></g>
+          <path d="M236 44h40v110h-40Z" fill="#17181c"/><path d="M236 60h40v12h-40Z" fill="#e5342b"/>
+          <path d="M0 300V120l72 44v-44l72 44v-44l72 44h104v136Z" fill="#17181c"/>
+          <g fill="#ffd400"><path d="M24 186h34v26H24ZM72 186h34v26H72ZM120 186h34v26h-34Z"/></g>
+          <path d="M184 176h136v124H184Z" fill="#2b2d34"/><path d="M184 176h136v14H184Z" fill="#e5342b"/>
+          <path d="M184 190h136v10H184Zm0 18h136v3H184Z" fill="#17181c"/>
+        </svg>
+        <div class="belt-window"><div id="belt" class="belt"></div></div>
+        <div class="rail" aria-hidden="true"></div>
+      </div>
+      <button id="belt-toggle" class="belt-toggle" type="button" aria-pressed="false">Bandı durdur</button>
+    </section>
 
-      <div class="bento" aria-label="Rakamlarla Project Factory">
-        <div class="tile tile-big">
-          <span class="tile-label">Toplam ürün ve prototip</span>
-          <strong id="stat-products">38</strong>
-          <p>Her biri bir problemden doğdu, her biri denenebilir ya da yolda.</p>
+    <section id="line-section" class="shell section">
+      <div class="head">
+        <h2>Üretim hattında ne var?</h2>
+        <p>Şu an üzerinde çalıştığımız projeler ve hangi aşamada oldukları.</p>
+      </div>
+      <ul id="line" class="line"></ul>
+      <p class="tracker"><a class="btn line" href="https://claude.ai/artifact/AdY2c7kxfKFxyE9aCCk99q" target="_blank" rel="noopener noreferrer">Proje takip çizelgesi</a><span>Yalnız site sahibine açık.</span></p>
+    </section>
+
+    <section id="products" class="catalog">
+      <div class="shell section">
+        <div class="head">
+          <h2>Problemine göre bul.</h2>
+          <p>Katalogda <b id="stat-products">45</b> ürün ve prototip var. Hemen açılabilen: <b id="stat-live">37</b>.</p>
         </div>
-        <div class="tile"><span class="tile-label">Canlı demo</span><strong id="stat-live">30</strong></div>
-        <div class="tile"><span class="tile-label">Çözüm alanı</span><strong id="stat-areas">9</strong></div>
-        <div class="tile tile-accent"><span class="tile-label">Son eklenen</span><strong>+<span id="stat-new">10</span></strong><p>Aralık 2026</p></div>
-      </div>
-    </section>
-
-    <section class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>Gemi mühendisliği</span><span>Trading</span><span>Kariyer</span><span>İş araçları</span><span>Büyüme</span><span>Günlük yaşam</span><span>Eğitim</span><span>Verimlilik</span><span>Medya</span>
-        <span>Gemi mühendisliği</span><span>Trading</span><span>Kariyer</span><span>İş araçları</span><span>Büyüme</span><span>Günlük yaşam</span><span>Eğitim</span><span>Verimlilik</span><span>Medya</span>
-      </div>
-    </section>
-
-    <section id="new" class="section shell">
-      <div class="section-head">
-        <div><span class="kicker">Yeni eklenenler</span><h2>Fabrikadan yeni çıkanlar.</h2></div>
-        <p>Son dönemde yayına aldığımız ürünler. Birine dokun, ne işe yaradığını ve canlı linkini gör.</p>
-      </div>
-      <div id="new-grid" class="new-grid"></div>
-    </section>
-
-    <section id="featured" class="section shell">
-      <div class="section-head">
-        <div><span class="kicker">Şu an canlı</span><h2>Hemen deneyebileceklerin.</h2></div>
-        <p>Görsel taslak değil. Butona bas, ürünü aç, kendin dene.</p>
-      </div>
-      <div id="featured-grid" class="featured-grid"></div>
-    </section>
-
-    <section id="products" class="section shell">
-      <div class="section-head">
-        <div><span class="kicker">Ürün kütüphanesi</span><h2>Problemine göre bul.</h2></div>
-        <p>Ürünleri teknolojiye göre değil, çözdüğü probleme ve kullanıldığı alana göre ayırıyoruz.</p>
-      </div>
-      <div class="toolbar">
-        <label class="search">
-          <span class="sr-only">Ürünlerde ara</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="search" type="search" placeholder="Ürün, alan veya problem ara…" autocomplete="off" />
-        </label>
-        <div class="filters" id="filters" role="toolbar" aria-label="Alan filtresi"></div>
-      </div>
-      <div id="product-grid" class="grid"></div>
-      <p id="empty" class="empty" hidden>Bu aramaya uyan ürün yok. Başka bir kelime dene ya da “Tümü”ne dön.</p>
-    </section>
-
-    <section id="lab" class="section shell">
-      <div class="lab-panel">
-        <div class="section-head">
-          <div><span class="kicker">Fabrika döngüsü</span><h2>Fikirden canlı ürüne.</h2></div>
-          <p>Uzun yol haritası yok. Küçük ama çalışan ürün, gerçek kullanım, hızlı karar.</p>
+        <div class="tools">
+          <label class="search" for="search"><span class="sr">Ürünlerde ara</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="search" type="search" placeholder="Ürün, alan veya problem ara" autocomplete="off" /></label>
+          <div class="filters" id="filters" role="group" aria-label="Alan filtresi"></div>
         </div>
-        <ol class="pipeline">
-          <li><span>01</span><h3>Problemi seç</h3><p>Gerçek kullanıcı davranışından veya kendi işimizdeki sürtünmeden başlarız.</p></li>
-          <li><span>02</span><h3>İlk sürümü çıkar</h3><p>En kritik değeri veren en küçük çalışan ürünü yayınlarız.</p></li>
-          <li><span>03</span><h3>Gerçekte test et</h3><p>Demo, beta veya doğrudan kullanımla hızlı geri bildirim toplarız.</p></li>
-          <li><span>04</span><h3>Büyüt ya da bırak</h3><p>İşe yarıyorsa yatırım yaparız. Yaramıyorsa enerjiyi başka probleme veririz.</p></li>
-        </ol>
+        <p id="count" class="sr" role="status"></p>
+        <div id="product-grid" class="grid"></div>
+        <p id="empty" class="empty" hidden>Bu aramaya uyan ürün yok. Başka bir kelime dene ya da “Tümü”ne dön.</p>
       </div>
     </section>
 
-    <section id="about" class="section shell about">
-      <span class="kicker">Neden Project Factory</span>
-      <h2>Daha fazla fikir değil.<br><em>Daha fazla çalışan şey.</em></h2>
-      <p>Gemi mühendisliğinden trading ve kariyere, günlük yaşamdan iş operasyonlarına kadar gerçek problemlere küçük ama çalışan ürünler çıkaran bağımsız bir üretim alanı. Bir problemin mi var, ya da bir ürünü birlikte denemek mi istiyorsun? Yaz.</p>
-      <div class="about-actions"><a class="btn primary" href="mailto:hello@trendflowapp.com">İletişime geç <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#products">Ürünleri incele</a></div>
+    <section id="lab" class="shell section">
+      <div class="head"><h2>Fikirden canlı ürüne</h2><p>Uzun yol haritası yok. Küçük ama çalışan ürün, gerçek kullanım, hızlı karar.</p></div>
+      <ol class="steps">
+        <li><h3>Problemi seç</h3><p>Gerçek kullanıcı davranışından veya kendi işimizdeki sürtünmeden başlarız.</p></li>
+        <li><h3>İlk sürümü çıkar</h3><p>En kritik değeri veren en küçük çalışan ürünü yayınlarız.</p></li>
+        <li><h3>Gerçekte test et</h3><p>Demo, beta veya doğrudan kullanımla hızlı geri bildirim toplarız.</p></li>
+        <li><h3>Büyüt ya da bırak</h3><p>İşe yarıyorsa yatırım yaparız. Yaramıyorsa başka probleme geçeriz.</p></li>
+      </ol>
+    </section>
+
+    <section id="about" class="contact">
+      <div class="shell">
+        <h2>Bir problemin mi var?</h2>
+        <div><p>Bir ürünü birlikte denemek ya da kendi işindeki bir derdi anlatmak istersen yaz.</p>
+        <a class="btn yellow" href="mailto:hello@trendflowapp.com">hello@trendflowapp.com</a></div>
+      </div>
     </section>
   </main>
 
-  <footer class="shell footer">
-    <div><span class="brand-mark mini">PF</span><strong>Project Factory</strong></div>
-    <span>Daha az kur, daha çok çöz, gerçek ürün çıkar. · © <span id="year">2026</span></span>
-  </footer>
+  <footer><div class="shell"><strong>Project Factory</strong><span>© <span id="year">2026</span></span></div></footer>
 
-  <div class="modal" id="product-modal" aria-hidden="true">
-    <div class="modal-backdrop" data-close-modal></div>
-    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button class="modal-close" data-close-modal aria-label="Kapat"><span aria-hidden="true">✕</span></button>
-      <div id="modal-content"></div>
-    </article>
-  </div>
-
+  <dialog id="product-modal" aria-labelledby="modal-title">
+    <button class="close" type="button" data-close-modal aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div id="modal-content"></div>
+  </dialog>
   <script src="./script.js"></script>
 </body>
 </html>
